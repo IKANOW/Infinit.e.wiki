@@ -6,4 +6,4 @@ The web-site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[[Release v0.1.4748 2012 04 04]]
+[Release-v0.1.4748---2012-04-04](https://github.com/IKANOW/Infinit.e/wiki/Release-v0.1.4748---2012-04-04)
