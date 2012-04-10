@@ -1,5 +1,11 @@
-NOTE: this release affects Infinit.e-preinstall only, not Infinit.e
-
 Release notes:
 
 # (INF-1408) Removed a binary whose EULA was contradictory, but it appears (from EULAs associated with later releases) that it was their intention to make it non-distributable
+
+# (INF-1406) Updated JCIFS version used in Infinit.e
+
+# (INF-1295) Fixed bug in GraphML export function
+
+# (INF-1394) Fixed API average time alert
+
+# (INF-1371) Fixed Chrome incompatibility with query/save load
