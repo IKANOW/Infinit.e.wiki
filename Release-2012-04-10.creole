@@ -1,4 +1,4 @@
-Release notes:
+Release notes for v0.1.4776:
 
 # (INF-1408) Removed a binary whose EULA was contradictory, but it appears (from EULAs associated with later releases) that it was their intention to make it non-distributable
 # (INF-1406) Updated JCIFS version used in Infinit.e
