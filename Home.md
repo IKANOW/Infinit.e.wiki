@@ -8,6 +8,8 @@ The web-site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.4776 - 2012-04-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - Removed probably-not-distributable-binaries + a few bug fixes
+[Release-v0.1.4998 - 2012-0503](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - May 2012 release, highlights: entity/association filter in the API and GUI; a new harvest module supporting link scraping.
 
-[Release-v0.1.4748 - 2012-04-04](https://github.com/IKANOW/Infinit.e/wiki/Release-v0.1.4748---2012-04-04) - First release
+[Release-v0.1.4776 - 2012-04-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - Removed probably-not-distributable-binaries + a few bug fixes.
+
+[Release-v0.1.4748 - 2012-04-04](https://github.com/IKANOW/Infinit.e/wiki/Release-v0.1.4748---2012-04-04) - First OSS release.
