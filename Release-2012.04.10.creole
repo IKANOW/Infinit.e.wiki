@@ -1,4 +1,4 @@
-Release notes for v0.1.4986:
+Release notes for v0.1.4993:
 
 New functionality and technology upgrades:
 # (INF-1429) Added the ability to filter document retrieval and aggregation on entity types and association verb categories
