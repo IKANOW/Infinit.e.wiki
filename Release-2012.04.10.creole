@@ -1,7 +1,30 @@
-Release notes for v0.1.4776:
+Release notes for v0.1.4986:
 
-# (INF-1408) Removed a binary whose EULA was contradictory, but it appears (from EULAs associated with later releases) that it was their intention to make it non-distributable
-# (INF-1406) Updated JCIFS version used in Infinit.e
-# (INF-1295) Fixed bug in GraphML export function
-# (INF-1394) Fixed API average time alert
-# (INF-1371) Fixed Chrome incompatibility with query/save load
+New functionality and technology upgrades:
+# (INF-1429) Added the ability to filter document retrieval and aggregation on entity types and association verb categories
+# (INF-1282) Added a new harvester sub-module of RSS allowing pages to be scraped for links using Javascript
+# (INF-1363) Moved to Restlet 2.0
+# (INF-1432) Allow suspension of sources by setting "searchCycle_secs" to -1
+# (INF-1425) Added per-source and per-system overrides for user-agent field, other RSS control parameters
+# (INF-1411) Integrated Hadoop install scripts with latest Cloudera release
+# (INF-1398) Source builder improvements
+
+Bug fixes and improvements:
+# (INF-696) Now saves content for harvested files
+# (INF-1359) Worked around classloader issues that were preventing custom harvest modules from being loaded in tomcat (ie for api/config/source/test)
+# (INF-1428) Fixed geo query bug (wasn't getting applied to document or association geotags, only entities)
+# (INF-1405) Added some robustness to Elasticsearch configuration to detect split-brain situations and shutdown
+# (INF-1358) Improved robustness of database install and start script
+# (INF-1378) Fixed bug in positioning of heatmap when map widget was resized
+# (INF-1393) Improved robustness of tomcat shutdown script
+# (INF-1404) Fixed source count when documents were deleted
+# (INF-1412) Improved Map/Reduce scheduling API
+# (INF-1406) Worked around JCIFS deadlock (pending a fix in the next JCIFS release)
+# (INF-1403) Switched incorrectly ordered positive and negative sentiment in sentiment widget
+# (INF-1363) Fixed streaming HTTP bug that was preventing Chrome from opening PDFs from Infinit.e shares/knowledge store
+# (INF-1391) Fixed bug in RSS include/exclude regexes
+# (INF-1424) Added check to avoid duplicate community invite emails being sent
+# (INF-1419) Added robustness to weekly batch script, to avoid rogue (split brain) "masters" from running the script at the same time as the legitimate master
+# (INF-1386) Fixed tomcat configuration to support Tika 
+# (INF-1389) Added the ability to specify fullText fields from the Structured Analysis Harvester
+# (INF-1371) Finished support for loading and saving queries from the GUI
