@@ -8,7 +8,7 @@ The web-site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.5189 - 2012-06-05](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.06.05) - May 2012 release, highlights: xpath support for web metadata generation, hadoop plugin manager gui, hadoop test harness.
+[Release-v0.1.5189/5352 - 2012-06-05](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.06.05) - June 2012 release, highlights: xpath support for web metadata generation, hadoop plugin manager gui, hadoop test harness (current revision 5352 is functionally equivalent). *Next release August!*
 
 [Release-v0.1.4993 - 2012-05-03](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - May 2012 release, highlights: entity/association filter in the API and GUI; a new harvest module supporting link scraping.
 
