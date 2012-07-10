@@ -1,4 +1,4 @@
-Release notes for v0.1.5189/5352: *(5352 is a functionally equivalent rebuild)*
+Release notes for v0.1.5189/5352 (5352 is a functionally equivalent rebuild):
 
 New functionality and technology upgrades:
 # (INF-1452) Xpath support in the Unstructured Analysis Handler
