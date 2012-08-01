@@ -8,7 +8,7 @@ The web-site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.5707 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: [a new integrated user/community/source manager GUI](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager), [SSL support](https://ikanow.jira.com/wiki/display/INFOSS/Installing+SSL+into+the+Interface+Engine), [more Tika support for "office" documents](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines).
+[Release-v0.1.5728 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: [a new integrated user/community/source manager GUI](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager), [SSL support](https://ikanow.jira.com/wiki/display/INFOSS/Installing+SSL+into+the+Interface+Engine), [more Tika support for "office" documents](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines).
 
 [Release-v0.1.5189/5352 - 2012-06-05](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.06.05) - June 2012 release, highlights: [xpath support for web metadata generation](https://ikanow.jira.com/wiki/display/INFAPI/Unstructured+Analysis+-+Overview), [hadoop plugin manager gui](https://ikanow.jira.com/wiki/display/INFAPI/GUI+Utilities+-+Plugin+Manager), [hadoop test harness](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide) (current revision 5352 is functionally equivalent). 
 
