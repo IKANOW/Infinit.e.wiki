@@ -2,7 +2,6 @@ Release notes for v0.1.TODO
 
 **New functionality and technology upgrades:**
 # (INF-1433, INF-1436, INF-1575, INF-1548) First release of an integrated web gui to allow user, community, and source management
-# (INF-1466) Official release of support for javascript-controlled crawling in the Feed Harvester
 # (INF-1577, INF-1607) Added support for SSL to the GUI
 # (INF-1524) Support for saved queries using the custom processing engine
 # (INF-1478) New "Tika" text extractor, provides ability to harvest office docs/PDFs/etc using Tika from the Feed Harvester
@@ -24,6 +23,7 @@ Social
 # (INF-1526) Improved dependency handling in plugin manager + support for saved queries
 * Harvesting and Enrichment:
 # (INF-1478) Added local filesystem support to the File Harvester
+# (INF-1466) Enhancements to the link scraping Feed Harvest module
 # (INF-1530) Removed artificial restrictions on what JDBC libraries were supported by Infinit.e
 # (INF-1360, INF-1595, INF-1475) Scripting improvements to the Structured Analysis Harvester (misc fixes, fields to allow removal of unwanted metadata, and rejecting of unwanted documents)
 # (INF-1231) Added the ability to specify "sentiment" and "linkdata" of entities from the Structured Analysis Harvester
