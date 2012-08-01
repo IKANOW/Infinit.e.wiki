@@ -8,14 +8,13 @@ Release notes for v0.1.TODO
 # (INF-1478) New "Tika" text extractor, provides ability to harvest office docs/PDFs/etc using Tika from the Feed Harvester
 
 **Bug fixes and improvements:**
-Access and Visualization:
+* Access and Visualization:
 # (INF-1506) Changed around the structure of the tomcat configuration: the "webapps" directory can now have any WAR/directory placed in it to be published
 # (INF-1506) (also) Operator-configurable filter for which REST commands can be accessed remotely
 # (INF-1538) Updated the widget development environment to take into account the widget configuration store
 Social
 # (INF-1525) Built 2-stage community delete function (second time deletes all sources/shares/documents)
-Knowledge
-Custom processing:
+* Custom processing:
 # (INF-1545) Allow specification of per-job Hadoop parameters to the custom processing engine
 # (INF-1585) Fixed bugs in multi-node Hadoop job provisioning
 # (INF-1574) Improved JAR/job management in the plugin manager
@@ -23,7 +22,7 @@ Custom processing:
 # (INF-1606) Optionally limited the number of concurrent Hadoop jobs
 # (INF-1542, INF-1591) Bug fixes and improvements to Hadoop dependency handling
 # (INF-1526) Improved dependency handling in plugin manager + support for saved queries
-Harvesting and Enrichment:
+* Harvesting and Enrichment:
 # (INF-1478) Added local filesystem support to the File Harvester
 # (INF-1530) Removed artificial restrictions on what JDBC libraries were supported by Infinit.e
 # (INF-1360, INF-1595, INF-1475) Scripting improvements to the Structured Analysis Harvester (misc fixes, fields to allow removal of unwanted metadata, and rejecting of unwanted documents)
@@ -31,6 +30,6 @@ Harvesting and Enrichment:
 # (INF-1513, INF-1537) Scripting improvements to the Unstructured Analysis Handler (more fields available to "meta" javascript, ability to chain metadata generation and text cleansing scripts, ability to extract JSON objects using xpath)
 # (INF-1565) Provided configuration option to turn entity/association aggregation off, allows for better cluster performance when this function isn't required
 # (INF-1507, INF-1510) Ability to run Javascript callback whenever a document is updated
-Installation and Provisioning:
+* Installation and Provisioning:
 # (INF-1521) Fix for Redhat to replace /etc/alternatives/java with /use/bin/default/java
 # (INF-1495) Tighten memory use to avoid OOM issues with nodes running Hadoop
