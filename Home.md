@@ -8,7 +8,7 @@ The web-site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.5707 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: a new integrated user/community/source manager GUI, SSL support, more Tika support for "office" documents, a powerful web-crawling interface.
+[Release-v0.1.5707 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: a new integrated user/community/source manager GUI, SSL support, more Tika support for "office" documents.
 
 [Release-v0.1.5189/5352 - 2012-06-05](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.06.05) - June 2012 release, highlights: xpath support for web metadata generation, hadoop plugin manager gui, hadoop test harness (current revision 5352 is functionally equivalent). 
 
