@@ -1,6 +1,4 @@
-Release notes for v0.1.5707
-
-//(Note the pre-install RPMs are at revision 5725 - we upgraded our build platform and a few "rpmbuild" tweaks were necessary, nothing functional though)//
+Release notes for v0.1.5728
 
 **New functionality and technology upgrades:**
 # (INF-1433, INF-1436, INF-1575, INF-1548) First release of an integrated web gui to allow user, community, and source management
