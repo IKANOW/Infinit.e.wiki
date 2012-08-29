@@ -1,0 +1,16 @@
+Release notes for v0.1.5883:
+
+New functionality and technology upgrades:
+# (INF-1312) Provided a statistical TextRank-based keyphrase extractor, "textrank" that requires no API key and runs offline or online.
+# (INF-1590) Added the ability to sort and limit map/reduce results
+# (INF-1566) Added more fine-grained control over which field are indexed
+# (INF-1569) Allow communities to share Lucene indexes (eg for large numbers of small communities)
+# (INF-1583) Added a new Hadoop/MongoDB "splitter" library that supports typical Infinit.e map/reduce jobs better (x20 performance)
+# (INF-1457) Productionized "1-click source importer
+
+
+Bug fixes and improvements:
+# (INF-1534) Fixed bug in document geo tag specification via structured analysis handler
+# (INF-1633) Improved cookie security for the API and webapps
+# (INF-1625) Better user administration (change email addresses, change administrative privileges), also provide support to specify admin/test user account names at install time.
+
