@@ -8,7 +8,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.5883 - 2012-08-29](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.29) - September 2012 release, highlights: [A new all-purpose keyphrase extractor](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines), Sorting and limiting Map/Reduce results, More fine-grained control over field indexing, A new Hadoop splitter library that increases performance by x20 for typical Infinit.e clusters, A new Chrome extension that allows "1-click" source import.
+[Release-v0.1.5883 - 2012-08-29](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.29) - September 2012 release, highlights: [A new all-purpose keyphrase extractor](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines), support for sorting and limiting Map/Reduce results, more fine-grained control over field indexing, a new Hadoop splitter library that increases performance by x20 for typical Infinit.e clusters, and a new Chrome extension that allows "1-click" source import.
 
 [Release-v0.1.5728 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: [a new integrated user/community/source manager GUI](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager), [SSL support](https://ikanow.jira.com/wiki/display/INFOSS/Installing+SSL+into+the+Interface+Engine), [Tika support for web-accessible "office" documents](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines).
 
