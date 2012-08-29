@@ -6,7 +6,7 @@ New functionality and technology upgrades:
 # (INF-1566) Added more fine-grained control over which field are indexed
 # (INF-1569) Allow communities to share Lucene indexes (eg for large numbers of small communities)
 # (INF-1583) Added a new Hadoop/MongoDB "splitter" library that supports typical Infinit.e map/reduce jobs better (x20 performance)
-# (INF-1457) Productionized "1-click source importer
+# (INF-1457) Productionized "1-click source importer" Chrome plugin for easier OSI research.
 
 
 Bug fixes and improvements:
