@@ -1,0 +1,14 @@
+Release notes for v0.1.XXX:
+
+New functionality and technology upgrades:
+# (INF-1734) Beta (undocumented) release of a Java driver for accessing the Infinit.e API
+# (INF-1666) OSS release of a Hadoop JAR running a Javascript map/combine/reduce, which can be configured dynamically from the "user arguments"
+# (INF-1540) Added an optional security layer to Javascript scriptlets to prevent them from accessing local resources without authorization.
+
+Bug fixes and improvements:
+# (INF-1703) Support for metadata fields with "."s in them (URL encode "."s and "%"s)
+# (INF-1688) The rewrite_property_files.sh script now also applies changes to the cluster name, so the process for changing the configuration is 1) edit infinite.configuration.properies, 2) call rewrite_property_files.sh
+# (INF-1683) Turn off automatic date/number conversion in elasticsearch (to avoid field type mismatches between sources in the same community)
+# (INF-1682) Fixed bug where reset/newly-created sources with large search cycle times were ignored
+# (INF-1673) Added full POST support for custom/mapreduce/schedulejob and updatejob (workaround for RESTlet bug handling long URLs)
+# (INF-1520) Certain SMB implementations stored date with more granularity than MongoDB, resulting in files being updated every harvest cycle - fixed.
