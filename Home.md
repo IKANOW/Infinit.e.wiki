@@ -14,6 +14,8 @@ This page will contain details of all releases:
 
 [Release-v0.1.5728 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: [a new integrated user/community/source manager GUI](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager), [SSL support](https://ikanow.jira.com/wiki/display/INFOSS/Installing+SSL+into+the+Interface+Engine), [Tika support for web-accessible "office" documents](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines).
 
+(No July 2012 release, summer holidays!)
+
 [Release-v0.1.5352 - 2012-06-05](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.06.05) - June 2012 release, highlights: [xpath support for web metadata generation](https://ikanow.jira.com/wiki/display/INFAPI/Unstructured+Analysis+-+Overview), [hadoop plugin manager gui](https://ikanow.jira.com/wiki/display/INFAPI/GUI+Utilities+-+Plugin+Manager), [hadoop test harness](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide). 
 
 [Release-v0.1.4993 - 2012-05-03](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - May 2012 release, highlights: [entity/association filter in the API and GUI](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Output+options); a new harvest module supporting link scraping.
