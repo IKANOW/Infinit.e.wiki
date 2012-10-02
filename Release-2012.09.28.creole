@@ -1,4 +1,4 @@
-Release notes for v0.1.TBD (running into nightly build problems, awaiting JIRA support feedback):
+Release notes for v0.1.6074 (running into nightly build problems, awaiting JIRA support feedback):
 
 New functionality and technology upgrades:
 # (INF-1734) Beta (undocumented) release of a Java driver for accessing the Infinit.e API
