@@ -8,9 +8,8 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-**(Next release December 2012)**
 [Release-v0.1.6074 - 2012-09-28](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.09.28) - October 2012 release, highlights: Beta release of the [Java driver](https://github.com/IKANOW/Infinit.e/tree/master/core/infinit.e.data_model/src/com/ikanow/infinit/e/data_model/driver), a useful [Javascript prototyping engine for Hadoop](https://github.com/IKANOW/Infinit.e/tree/master/utility/infinit.e.hadoop.prototyping_engine), and a [security layer](https://ikanow.jira.com/wiki/display/INFAPI/Transforming+data+with+JavaScript) to prevent data leakage from harvester scripts.
-
+**(Next release December 2012)**
 [Release-v0.1.5883 - 2012-08-29](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.29) - September 2012 release, highlights: [A new all-purpose keyphrase extractor](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines), [support for sorting and limiting Map/Reduce results](https://ikanow.jira.com/wiki/display/INFAPI/Custom+-+Map+Reduce+-+Schedule+Job), [more fine-grained control over field indexing](https://ikanow.jira.com/wiki/display/INFAPI/Source+configuration+objects), [a new Hadoop splitter library that increases performance by x20 for typical Infinit.e clusters](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide), and a new Chrome extension that allows "1-click" source import.
 
 [Release-v0.1.5728 - 2012-08-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.08.01) - August 2012 release, highlights: [a new integrated user/community/source manager GUI](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager), [SSL support](https://ikanow.jira.com/wiki/display/INFOSS/Installing+SSL+into+the+Interface+Engine), [Tika support for web-accessible "office" documents](https://ikanow.jira.com/wiki/display/INFAPI/Enrichment+engines).
