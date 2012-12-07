@@ -24,4 +24,4 @@ This page will contain details of all releases:
 
 [Release-v0.1.4776 - 2012-04-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - Removed probably-not-distributable-binaries + a few bug fixes.
 
-[Release-v0.1.4748 - 2012-04-04](https://github.com/IKANOW/Infinit.e/wiki/Release-v0.1.4748---2012-04-04) - [First OSS release](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview).
+[Release-v0.1.4748 - 2012-04-04](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.04) - [First OSS release](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview).
