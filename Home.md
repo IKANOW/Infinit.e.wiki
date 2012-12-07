@@ -8,7 +8,9 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-**(No November 2012 release, paternity leave!)**
+[Release-v0.1.XXX - 2012-12-07](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.12.07) - December 2012 release, highlights: Beta release of Query Metrics widget, official CentOS6 compatibility for online installation, easier single-node Hadoop support, support for API keys, support for JSONP.
+
+(No November 2012 release, paternity leave!)
 
 [Release-v0.1.6074 - 2012-09-28](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.09.28) - October 2012 release, highlights: Beta release of the [Java driver](https://github.com/IKANOW/Infinit.e/tree/master/core/infinit.e.data_model/src/com/ikanow/infinit/e/data_model/driver), a useful [Javascript prototyping engine for Hadoop](https://github.com/IKANOW/Infinit.e/tree/master/utility/infinit.e.hadoop.prototyping_engine), and a [security layer](https://ikanow.jira.com/wiki/display/INFAPI/Transforming+data+with+JavaScript) to prevent data leakage from harvester scripts.
 
