@@ -1,4 +1,4 @@
-Release notes for v0.1.XXX:
+Release notes for v0.1.6410:
 
 New functionality and technology upgrades:
 # (INF-1817) Support for CentOS6 (Amazon 12.08) - online installs only.
