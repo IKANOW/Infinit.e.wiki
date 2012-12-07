@@ -1,1 +1,0 @@
-First open release of the platform.
