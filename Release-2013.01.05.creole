@@ -1,0 +1,20 @@
+Release notes for v0.1.XXX:
+
+New functionality and technology upgrades:
+# (INF-1205) Option to weight manually document scores based on source, type, or tag (API-only, not yet supported from the GUI)
+# (INF-1357) Option to adjust aggregation significance with relevance (eg when doing free text searches, weight down entities that occur in low relevance matches; API-only, not yet supported from the GUI)
+# (INF-1828) New query mode for large document:cluster size ratio, bypasses elasticsearch facets, generates approximate aggregations by hand
+# (INF-1844) Added proxy support to the harvester
+
+Bug fixes and improvements:
+# (INF-1392) Added "dot notation" for Structured Analysis Handler "iterateOver" field
+# (INF-1421) Added support for negative filtering of entity types and association keywords
+# (INF-1691) Added a link in the doc browser widget to view the document metadata in Infinit.e
+# (INF-1781) Prep work for moving to elasticsearch-0.19, build compatibility layer so same deployed code will work across both versions
+# (INF-1795) Fixed bug with JSONP support.
+# (INF-1796) Add the ability to refresh source information from GUI source manager, plus some additional status information on mouseover
+# (INF-1797) Skin the source monitor page and link from manager web pages
+# (INF-1827) Some minor performance improvements to post-harvest synchronizer process
+# (INF-1831) Some performance improvements to file harvester (currently slow with large numbers of files per source)
+# (INF-1843) Normalize ("fold") foreign encodings (remove diacritics etc)
+# (INF-1849) Fixed "sort by date" option in query API
