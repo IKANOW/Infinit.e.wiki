@@ -1,4 +1,4 @@
-Release notes for v0.1.6593:
+Release notes for v0.1.6612:
 
 New functionality and technology upgrades:
 # (INF-1205) Option to weight manually document scores based on source, type, or tag (API-only, not yet supported from the GUI)
