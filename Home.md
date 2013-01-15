@@ -24,7 +24,7 @@ This page will contain details of all releases:
 
 [Release-v0.1.5352 - 2012-06-05](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.06.05) - June 2012 release, highlights: [xpath support for web metadata generation](https://ikanow.jira.com/wiki/display/INFAPI/Unstructured+Analysis+-+Overview), [hadoop plugin manager gui](https://ikanow.jira.com/wiki/display/INFAPI/GUI+Utilities+-+Plugin+Manager), [hadoop test harness](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide). 
 
-[Release-v0.1.4993 - 2012-05-03](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - May 2012 release, highlights: [entity/association filter in the API and GUI](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Output+options); a new harvest module supporting link scraping.
+[Release-v0.1.4993 - 2012-05-03](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - May 2012 release, highlights: [entity/association filter in the API and GUI](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Output+options); [a new harvest module supporting link scraping](https://ikanow.jira.com/wiki/display/INFAPI/Using+the+Feed+Harvester).
 
 [Release-v0.1.4776 - 2012-04-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.04.10) - Removed probably-not-distributable-binaries + a few bug fixes.
 
