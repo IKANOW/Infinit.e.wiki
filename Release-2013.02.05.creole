@@ -1,0 +1,7 @@
+Release notes for v0.1.XXXX:
+
+New functionality and technology upgrades:
+# (INF-XXXX) XXX
+
+Bug fixes and improvements:
+# (INF-XXXX) XXXX
