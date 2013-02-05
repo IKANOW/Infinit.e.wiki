@@ -1,0 +1,24 @@
+Release notes for v0.1.XXXX:
+
+New functionality and technology upgrades:
+# (INF-1861) Added manual weighting and significance weighting to the GUI
+# (INF-1832) 5-10x Performance improvements to the harvester
+# (INF-1205) Added a manual entity alias framework to the query engine
+
+Bug fixes and improvements:
+# (INF-1890) Fixed RSS deduplication bug (with 2 identical sources, the same modified RSS document could be continually duplicated)
+# (INF-1889) Workaround for lack of robustness in MongoDB config servers, now they are created with a persistent Route53 hostname
+# (INF-1888) Fixes to manager to make it IE8-compatible
+# (INF-1873) Last monthly drop broke the "import query" function - fixed
+# (INF-1860) Fixed some query GUI bugs: (1) aggregation parameters from advanced options not applied, (2) "export query" saved the last performed query, not the currently displayed one
+# (INF-1831) Improved performance of checking for new updated files from the file harvester
+# (INF-1829) Made some MongoDB indexes sparse (minor performance improvement)
+# (INF-1828) Auto weight entity significance if time/geo decays are set
+# (INF-1827) Fixed a sync bug when syncing from start, also improved performance by working around Mongo <2.3 indexing issue
+# (INF-1810) Better reporting of errors from entity extractors
+# (INF-1801) Fixed bug where person's copy of communities weren't modified on community name change
+# (INF-1797) Minor visual and functional improvements to the source manager
+# (INF-1796) Minor visual improvements to the source monitor (more colors, more columns)
+# (INF-1672) Allow a metadata pipeline to be specified for "rss.searchConfig" (eg to support xpath before javascript)
+# (INF-1392) Added limited javascript support for "unstructuredAnalysis.simpleTextCleanser"
+# (INF-1369) Fixed minor bug with the query "skip" parameter (ignored skip>2000)
