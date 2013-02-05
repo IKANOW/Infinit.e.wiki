@@ -1,7 +1,12 @@
 Release notes for v0.1.XXXX:
 
 New functionality and technology upgrades:
+# (INF-1861) Added manual weighting and significance weighting to the GUI
 # (INF-XXXX) XXX
 
 Bug fixes and improvements:
+# (INF-1828) Auto weight entity significance if time/geo decays are set
+# (INF-1810) Better reporting of errors from entity extractors
+# (INF-1801) Fixed bug where person's copy of communities weren't modified on community name change
+# (INF-1672) TODO DOCUMENT?? Allow a metadata pipeline to be specified for "rss.searchConfig" (eg to support xpath before javascript)
 # (INF-XXXX) XXXX
