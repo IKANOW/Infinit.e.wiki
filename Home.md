@@ -8,7 +8,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.6844 - 2013-02-06](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.02.06) - February 2013 release, highlights: [Integrated query scoring options with GUI](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Scoring+Parameters), performance improvements to the harvester, [Manual entity aliasing framework](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Document+-+Query+-+Manual+Aliases).
+[Release-v0.1.6852 - 2013-02-06](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.02.06) - February 2013 release, highlights: [Integrated query scoring options with GUI](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Scoring+Parameters), performance improvements to the harvester, [Manual entity aliasing framework](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Document+-+Query+-+Manual+Aliases).
 
 [Release-v0.1.6643 - 2013-01-07](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.01.07) - January 2013 release, highlights: [Improvements to query scoring options](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Scoring+Parameters).
 
