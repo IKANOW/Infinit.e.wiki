@@ -10,10 +10,10 @@ Bug fixes and improvements:
 # (INF-1392) Added "dot notation" for Structured Analysis Handler "iterateOver" field
 # (INF-1421) Added support for negative filtering of entity types and association keywords
 # (INF-1691) Added a link in the doc browser widget to view the document metadata in Infinit.e
-# (INF-1781) Prep work for moving to elasticsearch-0.19, build compatibility layer so same deployed code will work across both versions
+# (INF-1781) (inc patch) Prep work for moving to elasticsearch-0.19, build compatibility layer so same deployed code will work across both versions
 # (INF-1795) Fixed bug with JSONP support.
 # (INF-1796) Add the ability to refresh source information from GUI source manager, plus some additional status information on mouseover
-# (INF-1797) Skin the source monitor page and link from manager web pages
+# (INF-1797) (inc patch) Skin the source monitor page and link from manager web pages
 # (INF-1827) Some minor performance improvements to post-harvest synchronizer process
 # (INF-1831) Some performance improvements to file harvester (currently slow with large numbers of files per source)
 # (INF-1843) Normalize ("fold") foreign encodings (remove diacritics etc)
