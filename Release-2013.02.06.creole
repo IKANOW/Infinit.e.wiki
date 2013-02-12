@@ -6,6 +6,8 @@ New functionality and technology upgrades:
 # (INF-1205) Added a manual entity alias framework to the query engine
 
 Bug fixes and improvements:
+# (INF-1892) (patch) Fixed RSS output format authentication bug
+# (INF-1891) (patch) Fixed some bugs in the plugin manager GUI
 # (INF-1890) Fixed RSS deduplication bug (with 2 identical sources, the same modified RSS document could be continually duplicated)
 # (INF-1889) Workaround for lack of robustness in MongoDB config servers, now they are created with a persistent Route53 hostname
 # (INF-1888) Fixes to manager to make it IE8-compatible
