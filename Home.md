@@ -8,7 +8,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.7006 - 2013-03-11](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.03.11) - March 2013 release, highlights: [Alpha release of "moments", per-entity temporal aggregations](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Output+options#Knowledge-Query-Outputoptions-Moments), [Visual and functional improvements to the widgets](https://ikanow.jira.com/wiki/display/INFAPI/Quickstart), [Basic security framework for sharing](https://ikanow.jira.com/wiki/display/INFAPI/Share+JSON+Format).
+[Release-v0.1.7006 - 2013-03-11](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.03.11) - March 2013 release, highlights: [Alpha release of "moments", per-entity temporal aggregations](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Output+options#Knowledge-Query-Outputoptions-Moments), [Visual and functional improvements to the widgets](https://ikanow.jira.com/wiki/display/INFAPI/Quickstart), [Basic security framework for sharing](https://ikanow.jira.com/wiki/display/INFAPI/Share+JSON+Format). **Note includes a change to the DB RPM, and a (very minor) breaking change to the alias framework.**
 
 [Release-v0.1.6852 - 2013-02-06](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.02.06) - February 2013 release, highlights: [Integrated query scoring options with GUI](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Scoring+Parameters), performance improvements to the harvester, [Manual entity aliasing framework](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Document+-+Query+-+Manual+Aliases).
 
