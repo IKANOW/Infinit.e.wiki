@@ -1,0 +1,24 @@
+Release notes for v0.1.7006:
+
+**(Note "breaking changes" below)**
+
+New functionality and technology upgrades:
+# (INF-1915) Added "endorsed" property to shares, provides a basic security model for application uses like aliasing.
+# (INF-1893) Timeline improvements: volume count in the overview band, some additional display options, improved color palette.
+# (INF-1798) Implemented saving of options for the following widgets: significance, sentiment, timeline, event graph, document (map was already done - event graph and query metrics still tbd).
+# (INF-955) Alpha version of per-entity temporal moments.
+
+Bug fixes and improvements:
+# (INF-1907) Improved document serialization: counts were getting converted to ints, resulting in slow database moves occurring when the counts were updated (also improves serialization performance)
+# (INF-1891) Fixed some minor bugs in Hadoop support: add exception handler in prototype engine for malformed records, fixed some issues with updating jobs in the plugin manager
+# (INF-1877) Customization support - can specify a custom logo image URL, replacing the IKANOW logo (ui.logo.url in the configuration).
+# (INF-1781) Fixed 0.18/0.19 elasticsearch compatibility layer (plus tested 0.19 operationally), will move to elasticsearch version 0.19 next month.
+# (INF-1434) Within sentiment/significance/event graph widgets, now combine entities/associations from both the aggregations and the promoted documents.
+# (INF-1406) Tidied up DB backup scripts to work with multi-sharded databases
+# (INF-1228) Fixed all known issues with multi-sharded databases (also now compacts DB weekly to improve its performance)
+
+**Breaking Changes:**
+
+# (INF-1915) Existing alias shares will stop working (because they are not endorsed, and this is now necessary). To fix, either unshare/reshare them with the desired communities, or use the "endorse" API call.
+
+Note also that the DB RPM has been updated, though it is not necessary to update unless you are running more than one MongoDB shard - this can be installed with minimal disruption by using "rpm -U --noscripts".
