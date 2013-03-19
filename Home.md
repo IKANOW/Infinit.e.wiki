@@ -14,7 +14,7 @@ This page will contain details of all releases:
 
 [Release-v0.1.6643 - 2013-01-07](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.01.07) - January 2013 release, highlights: [Improvements to query scoring options](https://ikanow.jira.com/wiki/display/INFAPI/Knowledge+-+Query+-+Scoring+Parameters).
 
-[Release-v0.1.6410 - 2012-12-07](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.12.07) - December 2012 release, highlights: Beta release of Query Metrics widget, [official CentOS6 compatibility for online installation](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading+and+installing+the+platform), easier single-node Hadoop support (["local_mode"](https://ikanow.jira.com/wiki/display/INFOSS/2+-+infinit.e-hadoop-installer.offline+or+.online)), [support for API keys](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager+-+People), [support for JSONP](https://ikanow.jira.com/wiki/display/INFAPI/API+Framework#Overview).
+[Release-v0.1.6410 - 2012-12-07](https://github.com/IKANOW/Infinit.e/wiki/Release-2012.12.07) - December 2012 release, highlights: Beta release of Query Metrics widget, [official CentOS6 compatibility for online installation](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading+and+installing+the+platform), easier single-node Hadoop support (["local_mode"](https://ikanow.jira.com/wiki/display/INFOSS/2+-+infinit.e-hadoop-installer.offline+or+.online)), [support for API keys](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager+-+People), [support for JSONP](https://ikanow.jira.com/wiki/display/INFAPI/API+Framework#Overview), support for ingesting JSON files.
 
 (No November 2012 release, paternity leave!)
 
