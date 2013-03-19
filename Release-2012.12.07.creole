@@ -4,6 +4,7 @@ New functionality and technology upgrades:
 # (INF-1817) Support for CentOS6 (Amazon 12.08) - online installs only.
 # (INF-1795) API support for JSONP.
 # (INF-1777) Added the ability to run Hadoop JARs via the core server without installing Hadoop (ie in a single thread) - useful for single-node installs.
+# (INF-1692) Support for JSON file ingest
 # (INF-1203) Alpha release of manual entity/synonym specification (work-in-progress still, Beta should be available next month).
 # (INF-1059) Beta release of the query browser widget, allows analysis of source metadata, entities, and associations returned from queries.
 # (INF-513) Support for API keys
