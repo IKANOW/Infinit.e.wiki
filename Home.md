@@ -4,6 +4,8 @@ The web site describing the open source Infinit.e platform is [here](https://ika
 
 This includes instructions for using yum to download the binaries generated from the sources maintained here: [yum install details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading+and+installing+the+platform).
 
+An archive of all old releases (starting Jan 2013) is [here](https://ikanow.jira.com/builds/browse/label/release).
+
 The web site describing the Infinit.e REST and Widget APIs is [here](https://ikanow.jira.com/wiki/display/INFAPI/Home).
 
 This page will contain details of all releases:
