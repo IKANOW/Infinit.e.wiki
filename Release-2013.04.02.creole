@@ -1,0 +1,27 @@
+Release notes for v0.1.XXX:
+
+**(Note "breaking changes" below)**
+
+New functionality and technology upgrades:
+# (INF-1937) Added "nugget" indicating significant changes to the advanced query settings
+# (INF-1931) Added include/exclude regex path in the file harvester
+# (INF-1781) Moved to elasticsearch-0.19 (See breaking changes below)
+# (INF-955) Temporal aggregation - developed and installed daily map/reduce scripts that aggregates sentiment and document count by day. Coming next month: API access to the information generated.
+
+Bug fixes and improvements:
+# (INF-1942) Updated interface and processing-engine RPMs to support custom "~tomcat/.bash_profile" (needed by some custom entity extractors)
+# (INF-1940) Improved support for custom entity extractors (now only needs to be copied to one place)
+# (INF-1938) Minor updates to the data model (document.displayUrl, assocation.sentiment)
+# (INF-1935) Added the ability to use file paths to retrieve documents with the API call "document/file/get" (including adding better encoding type recognition)
+# (INF-1934) Improvements to GUI source manager performance
+# (INF-1933) Improved performance of the timeline widget
+# (INF-1926) The datastore initialization code (legacy indexes dropped) caused document cursors to be dropped (resulting in some queries being dropped, some re-indexing to fail, bulk document deletion to fail - particularly with low harvest cycles)
+# (INF-1920) Some minor widget bugs (race condition with reloading saved configuration, added entity name encoding to XML in event graph)
+# (INF-1894) Convert dates returned from the API to UTC
+# (INF-1595) Removed the ability to specify URL from the structured analysis handler (because the URL is also used for deduplication) - now use "displayUrl" instead. Also fixed some association "iterateOver" bugs. (See breaking changes below)
+
+**Breaking Changes:**
+
+# (INF-1781) Moved to elasticsearch 0.19 (0.18 is still supported for the foreseeable future): existing clusters should be upgraded at some point, as described [here, under "release notes" for  0.19.0](http://www.elasticsearch.org/downloads/page/3/).
+# (INF-1595) Sources that specify the URL from the structured analysis handler will need to be updated to either use XmlSourceName/XmlPrimaryKey or displayUrl instead,
+
