@@ -1,4 +1,4 @@
-Release notes for v0.1.XXX:
+Release notes for v0.1.7194:
 
 **(Note "breaking changes" below)**
 
@@ -22,5 +22,5 @@ Bug fixes and improvements:
 
 **Breaking Changes:**
 
-# (INF-1781) Moved to elasticsearch 0.19 (0.18 is still supported for the foreseeable future): existing clusters should be upgraded at some point, as described [http://www.elasticsearch.org/downloads/page/3|here, under "release notes" for 0.19.0.]
+# (INF-1781) Moved to elasticsearch 0.19 (0.18 is still supported for the foreseeable future): existing clusters should be upgraded at some point, as described [[here, under "release notes" for 0.19.0.|http://www.elasticsearch.org/downloads/page/3/]]
 # (INF-1595) Sources that specify the URL from the structured analysis handler will need to be updated to either use XmlSourceName/XmlPrimaryKey or displayUrl instead,
