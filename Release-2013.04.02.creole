@@ -3,9 +3,12 @@ Release notes for v0.1.7194:
 **(Note "breaking changes" below)**
 
 New functionality and technology upgrades:
+# (INF-1946) Added support for including sentiment ranges in entity/association queries
+# (INF-1945) Added diagnostic "explain" option to query to help understand/describe Lucene score
 # (INF-1937) Added "nugget" indicating significant changes to the advanced query settings
 # (INF-1931) Added include/exclude regex path in the file harvester
 # (INF-1781) Moved to elasticsearch-0.19 (See breaking changes below)
+# (INF-1458) Released "1-click" chrome extension as open source
 # (INF-955) Temporal aggregation - developed and installed daily map/reduce scripts that aggregates sentiment and document count by day. Coming next month: API access to the information generated.
 
 Bug fixes and improvements:
