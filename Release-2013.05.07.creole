@@ -9,7 +9,7 @@ New functionality and technology upgrades:
 # (INF-1367) Major tidy up of content storage data model (backwards compatible)
 
 Bug fixes and improvements:
-# (INF-1974) 
+# (INF-1974) Fixed bug where port 80 access to GUI didn't work when the UI endpoint was set to automatic
 # (INF-1970) Fixed bugs with source weighting - GUI bug prevented weightings from being removed from advanced settings page, API bug didn't apply the weightings to the Lucene query
 # (INF-1965) Tidy up of library JAR files to remove deduplication, update gson/guava/mongo libraries everywhere
 # (INF-1963) Starting building a NoSQL harvester based on the Kundera ORM
