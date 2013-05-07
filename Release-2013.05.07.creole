@@ -1,0 +1,21 @@
+Release notes for v0.1.7353:
+
+New functionality and technology upgrades:
+
+# (INF-1972) Improved control for significance and sentiment widgets, including allowing query entity+sentiment from the sentiment widget
+# (INF-1961) Support for exporting the results of custom plugins to HDFS (in particular for exporting Mahout vectors)
+# (INF-1957) Built a document-aware drag/drop framework inside the GUI (example implementation in significance, sentiment and event graph widgets)
+# (INF-1955) Support for S3 file harvesting
+# (INF-1367) Major tidy up of content storage data model (backwards compatible)
+
+Bug fixes and improvements:
+# (INF-1974) 
+# (INF-1970) Fixed bugs with source weighting - GUI bug prevented weightings from being removed from advanced settings page, API bug didn't apply the weightings to the Lucene query
+# (INF-1965) Tidy up of library JAR files to remove deduplication, update gson/guava/mongo libraries everywhere
+# (INF-1963) Starting building a NoSQL harvester based on the Kundera ORM
+# (INF-1953) In the GUI, the relevance/significance slider in the advanced options was being ignored
+# (INF-1952) Improved performance of entity extractors that create large number of associations - associations now by default aggregated in the background, like entities
+# (INF-1951) In people manager, added support for encoded passwords containing the character %5C (update password was failing)
+# (INF-1950) Initial support for splitting (hypothetically huge) communities into several indexes - now support on API side but never created by harvester
+# (INF-1948) Centered widget tabs in the GUI to stop them from overwriting the filter notification
+# (INF-1948) Drop (instead of clearing) custom collections when the plugin is run, otherwise chunks aren't deleted
