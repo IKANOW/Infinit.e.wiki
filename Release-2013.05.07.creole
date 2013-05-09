@@ -14,8 +14,11 @@ Bug fixes and improvements:
 # (INF-1965) Tidy up of library JAR files to remove deduplication, update gson/guava/mongo libraries everywhere
 # (INF-1963) Starting building a NoSQL harvester based on the Kundera ORM
 # (INF-1953) In the GUI, the relevance/significance slider in the advanced options was being ignored
-# (INF-1952) Improved performance of entity extractors that create large number of associations - associations now by default aggregated in the background, like entities
+# (INF-1952) Improved performance of entity extractors that create large number of associations - associations now by default aggregated in the background, like entities **(see breaking changes below)**
 # (INF-1951) In people manager, added support for encoded passwords containing the character %5C (update password was failing)
 # (INF-1950) Initial support for splitting (hypothetically huge) communities into several indexes - now support on API side but never created by harvester
 # (INF-1948) Centered widget tabs in the GUI to stop them from overwriting the filter notification
 # (INF-1948) Drop (instead of clearing) custom collections when the plugin is run, otherwise chunks aren't deleted
+
+**Breaking Changes:**
+# (INF-1951) The index names used by the API have changed. They get created the next time the harvester runs, until then the API errors with "2032". If no harvester is running, or it is in the middle of a long harvest, simple run "java -jar /opt/infinite-home/lib/infinit.e.mongo-indexer.jar --doc --verify" to fix the indexes by hand)
