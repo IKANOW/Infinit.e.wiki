@@ -1,0 +1,26 @@
+Release notes for v0.1.XXX:
+
+New functionality and technology upgrades:
+
+# (INF-2001) Added "HttpFields" to "rss" and "rss.searchConfig" to allow arbitrary HTTP fields to be specified (eg "Authorization" for the twitter API)
+# (INF-1995) Added alias support to the Infinit.e JAVA driver
+# (INF-1990) Added the ability to set the initial query/display in the GUI
+# (INF-1977) New flag "D" for "unstructuredAnalysis.meta", means duplicate "fieldName" objects can get created if desired
+# (INF-1922, INF-1929) Continuing work on the forthcoming "source pipeline", still not functional
+# (INF-1799) Major visual and functional improvements to source editor (including colorized/indented/linted code editing and javascript tabs for global scripts)
+
+Bug fixes and improvements:
+
+# (INF-2004) In "rss.searchConfig" mode, fixed bug where with small max docs (eg when testing) and many URLs, no documents were returned
+# (INF-2003) Added "globals" field to "rss.searchConfig", global javascript declarations accessible from both "rss.script" and "rss.extraMeta" (and displayed in function form in the new source editor, see XXX)
+# (INF-2000) Improve handling of class def errors in the harvester (eg missing extractors/enrichment engines)
+# (INF-1997) Added error constructs for "rss.searchConfig"
+# (INF-1994, INF-1983) Fixed bug in setting doc_content indexes
+# (INF-1993) Fixed bug in "iterateOver"/_value for entity specification in "structuredAnalysis", _values doesn't work with nested iterateOver (associations appears to have opposite issue, ie non-nested construct doesn't work; not going to fix that because everyone should be using nested from here on).
+# (INF-1992) Fixed bug with geo lookup involving only countryCode in "structuredAnalysis"
+# (INF-1998) Foreign OpenCalais entities weren't correctly encoded
+# (INF-1987) Source editor: don't require json title/desc to be set in "New Source" JSON since they are overwritten by the form entries anyway
+# (INF-1986) Specifying a root field for JSON caused the API/harvester thread to hang
+# (INF-1984) Fix bug in source editor for sources with " in the title
+# (INF-1981) "#"s in URLs could result in unencoded "#"s in source keys, which caused problems - now this is URL encoded
+# (INF-1976) Fixed bug in file harvester, handling spaces in folders
