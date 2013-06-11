@@ -1,4 +1,4 @@
-Release notes for v0.1.XXX:
+Release notes for v0.1-7552:
 
 New functionality and technology upgrades:
 
