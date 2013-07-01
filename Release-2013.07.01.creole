@@ -1,0 +1,17 @@
+Release notes for v0.1-XXX:
+
+New functionality and technology upgrades:
+
+# (INF-2011) Screenshotting framework for widgets, and added a "copy workspace link to clipboard"
+
+Bug fixes and improvements:
+
+# (INF-2017) The automatically built javascript hadoop engine used an old data model (and therefore the splitter didn't work)
+# (INF-2016) Fixed heat map scaling (most noticeable with small number of points with high counts)
+# (INF-2015) Allow admins to search any community for shares (not just communities to which they belong)
+# (INF-2014) Fixed query coverage/significance calculation bug (most noticeable when looking at a high frequency significance in a small query - got approximate query coverages of >100%)
+# (INF-2010) Aliasing improvements: master alias entity geotags are now used 
+# (INF-2009) Added local s3cmd cache (repo seemed to fail intermittently, which breaks the automated Amazon node generation scripts)
+# (INF-2006) Sleep before copying extractor JARs into tomcat directory (until tomcat directory exists!)
+# (INF-1901) Get more community information into the GUI framework (available from Widget API) - eg allows community tags to be read
+# (INF-1893) Fixed bug in the event timeline - the bubble width was not being calculated correctly (and the minimum width setting made it useless anyway)
