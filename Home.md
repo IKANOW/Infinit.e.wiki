@@ -10,6 +10,8 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
+[Release-v0.1.7654 - 2013-07-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.07.01) - July 2013 release, highlights: Mostly just minor bug fixes, plus a couple of copy/paste functions: the ability to copy a link describing the current workspace to the clipboard for sharing/retrieval, and the ability to snapshot individual widgets to an image that can be copied, or saved to file.
+
 [Release-v0.1.7552 - 2013-06-11](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.06.11) - June 2013 release, highlights: [Source Editor improvements](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager+-+Sources), [Ability to launch the GUI into a specified query via the URL](https://ikanow.jira.com/wiki/display/INFAPI/Override+the+GUI+setup+from+the+URL).
 
 [Release-v0.1.7362 - 2013-05-07](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.05.07) - May 2013 release, highlights: [Support for exporting Mahout vectors to HDFS](https://ikanow.jira.com/wiki/display/INFAPI/GUI+Utilities+-+Plugin+Manager), [A drag and drop framework for the main GUI, including example implementations in the significance/sentiment/event graph widgets](https://ikanow.jira.com/wiki/display/INFAPI/Special+Widget+Information#SpecialWidgetInformation-widgetdragdrop), [Support for harvesting from S3](https://ikanow.jira.com/wiki/display/INFAPI/Using+the+File+Harvester), [Opened access to document content storage](https://ikanow.jira.com/wiki/display/INFAPI/Document+Contents+JSON+Format). **Note includes a change to the elasticsearch index naming convention, which may require action, see the release page.**
