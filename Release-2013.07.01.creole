@@ -6,6 +6,7 @@ New functionality and technology upgrades:
 
 Bug fixes and improvements:
 
+# (INF-2052) Fix for start/stop scripts for Infinit.e services - weren't setting /var/lock/subsys locks and therefore weren't being shutdown correctly by the OS
 # (INF-2017) The automatically built javascript hadoop engine used an old data model (and therefore the splitter didn't work)
 # (INF-2016) Fixed heat map scaling (most noticeable with small number of points with high counts)
 # (INF-2015) Allow admins to search any community for shares (not just communities to which they belong)
