@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release-v0.1.7654 - 2013-07-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.07.01) - July 2013 release, highlights: Mostly just minor bug fixes, plus a couple of copy/paste functions: the ability to copy a link describing the current workspace to the clipboard for sharing/retrieval, and the ability to snapshot individual widgets to an image that can be copied, or saved to file.
+[Release-v0.1.7714 - 2013-07-01](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.07.01) - July 2013 release, highlights: Mostly just minor bug fixes, plus a couple of copy/paste functions: the ability to copy a link describing the current workspace to the clipboard for sharing/retrieval, and the ability to snapshot individual widgets to an image that can be copied, or saved to file.
 
 [Release-v0.1.7552 - 2013-06-11](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.06.11) - June 2013 release, highlights: [Source Editor improvements](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager+-+Sources), [Ability to launch the GUI into a specified query via the URL](https://ikanow.jira.com/wiki/display/INFAPI/Override+the+GUI+setup+from+the+URL).
 
