@@ -1,4 +1,4 @@
-Release notes for v0.1-7654:
+Release notes for v0.1-7714 (patched from the original v0.1-7654 because of INF-2111):
 
 New functionality and technology upgrades:
 
@@ -6,6 +6,7 @@ New functionality and technology upgrades:
 
 Bug fixes and improvements:
 
+# (INF-2111) Patch for critical bug: if root fields are specified for JSON, and the number of docs ingested exceeds the max docs (eg 5000 by default; 10 for GUI tests), and the root field is not the last element in the document, then the harvester will hang.
 # (INF-2052) Fix for start/stop scripts for Infinit.e services - weren't setting /var/lock/subsys locks and therefore weren't being shutdown correctly by the OS
 # (INF-2017) The automatically built javascript hadoop engine used an old data model (and therefore the splitter didn't work)
 # (INF-2016) Fixed heat map scaling (most noticeable with small number of points with high counts)
