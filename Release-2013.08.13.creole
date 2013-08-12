@@ -1,0 +1,34 @@
+Release notes for v0.1-XXX 
+
+TODO breaking change to Hadoop JARs (note the built-in javascript prototype jar not affected)
+
+New functionality and technology upgrades:
+
+# (INF-2120) Beta improvement to harvester performance: (large) sources can now be set as "distributed", and the harvester will attempt to distribute them concurrently across available threads
+# (INF-2119) Added the ability to use shares (including zip files) and custom results as inputs to the file harvester ("inf://share/<id>/<desc>" and "inf://custom/<jobname>"). In addition, added some built-in CSV (etc) processing.
+# (INF-2102) Improvements to the "custom" (map/reduce) API and GUI: added a debug mode, a "quick run" option for smaller jobs, and schedules other jobs faster if there are processing slots available *(Note: breaking change: need to recompile all JARs with the latest data_model JAR, see below)*
+# (INF-2101) Added keyboard shortcut to the widget snapshot function (INF-2011) eg providing support for capturing tooltips and mouseovers; it doesn't work perfectly though, due to limitations primarily in the iLOG widgets.
+# (INF-2059) Added bulk operations to the manager GUI (person, community, sources)
+# (INF-2028) You can now drag a 5th widget into the GUI canvas, it replaces whichever existing widget it is dragged over
+# (INF-2025) Beta administrator change: a new administrator role has been created: "administrator-on-request". With this role API operations that require administrator will fail unless administrator rights have been specifically requested (which lasts for 10 minutes or until manually relinquished)
+# (INF-1930) Security improvement: communities can now be configured to not publish their member lists. If the system community has this parameter set, then the "people" page of the manager will only display Infinit.e users who share a community other than the system community.
+# (INF-1229) Added the capabilty to create "reference" shares that point to JSON documents elsewhere in the system (eg can write a custom job to generate aliases and then use a reference share to point to that).
+
+Bug fixes and improvements:
+# (INF-2133) Weekly document count update script: fixed some MongoDB 2.4.x compatibility issues
+# (INF-2122) Fixed security holes in updating community members' roles
+# (INF-2117) Fixed link action for "https" documents in doc browser and timeline widgets
+# (INF-2115) Fixed bug in JSON file harvester, was stopping parsing filesafter "max docs per cycle" documents, and then never returning to those files
+# (INF-2114) Disabled hourly synchronization by default (and now doesn't delete DB entries with no index, only vice versa)
+# (INF-2113) Fixed timezone offsets in the timeline widget (not the event timeline widget yet)
+# (INF-2130) Improvements to the source editor: enable/disable source now publishes the source at the same time; there's now a revert button that replaces the temporary share with the published source (losing any changes made to the share)
+# (INF-2103) Restricted lat/long/distance specification in the GUI to digits and "."
+# (INF-2100): Sort communities in GUI/source monitor lexicographically
+# (INF-2097) Firefox had some issues with using the mouse-wheel, fixed
+# (INF-2073) Internal improvements to support for parent/child community hierarchies
+# (INF-2072) Added a "redirect" parameter to the Infinit.e home page for "single sign on" applications, redirects on successful logon only
+# (INF-2062): Search suggest (entity and event) now supports alias masters that aren't present in the data (ie except by replace it's aliases)
+# (INF-2053): Fixed rc.local symbolic links in latest Infinit.e Amazon Linux AMI
+# (INF-2051): Allow sentiment to be outside the range -1,1 (eg Salience via datasift seems to be in a much widget range, not sure what but have seen values like -15)
+# (INF-2024) Added a "copy widget" function to the widget uploader
+
