@@ -1,6 +1,6 @@
 Release notes for v0.1-XXX 
 
-**Note breaking changes under INF-2102 and "Breaking Changes:"
+**Note breaking changes below, under INF-2102, and "Breaking Changes" subsection 
 
 New functionality and technology upgrades:
 
