@@ -5,7 +5,7 @@ Release notes for v0.1-XXX
 New functionality and technology upgrades:
 
 # (INF-2120) Beta improvement to harvester performance: (large) sources can now be set as "distributed", and the harvester will attempt to distribute them concurrently across available threads
-# (INF-2119) Added the ability to use shares (including zip files) and custom results as inputs to the file harvester ("inf:~//share/<id>/<desc>" and "inf:~//custom/<jobname>"). In addition, added some built-in CSV (etc) processing.
+# (INF-2119) File harvester: added the ability to use shares (including zip files) and custom results as inputs ("inf:~//share/<id>/<desc>" and "inf:~//custom/<jobname>"). In addition, added some built-in CSV (etc) processing. In addition, added the ability to move/delete files after processing (file.renameAfterParse field).
 # (INF-2102) Improvements to the "custom" (map/reduce) API and GUI: added a debug mode, a "quick run" option for smaller jobs, and schedules other jobs faster if there are processing slots available **(Note: breaking change: need to recompile all Hadoop JARs with the latest data_model JAR, see below)**
 # (INF-2101) Added keyboard shortcut to the widget snapshot function (INF-2011) eg providing support for capturing tooltips and mouseovers; it doesn't work perfectly though, due to limitations primarily in the iLOG widgets.
 # (INF-2059) Added bulk operations to the manager GUI (person, community, sources)
