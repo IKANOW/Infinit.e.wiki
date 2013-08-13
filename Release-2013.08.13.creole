@@ -16,6 +16,7 @@ New functionality and technology upgrades:
 
 Bug fixes and improvements:
 # (INF-2133) Weekly document count update script: fixed some MongoDB 2.4.x compatibility issues
+# (INF-2131) S3 directories are now parsed recursively vs 1 one big list (reduces impact of "first 1000 files/dir only" bug)
 # (INF-2122) Fixed security holes in updating community members' roles
 # (INF-2117) Fixed link action for "https" documents in doc browser and timeline widgets
 # (INF-2115) Fixed bug in JSON file harvester, was stopping parsing filesafter "max docs per cycle" documents, and then never returning to those files
