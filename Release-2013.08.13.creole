@@ -1,5 +1,7 @@
 Release notes for v0.1-7912
 
+//(UPDATE: 22/Aug/2013: patched the pre-requisite RPMs only to v0.1-7972 with the only difference being fixes to the offline install scripts). The github source code will be updated normally with the Sep release.//
+
 **Note breaking changes below, under INF-2102, and "Breaking Changes" subsection 
 
 New functionality and technology upgrades:
