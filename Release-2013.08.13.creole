@@ -1,6 +1,6 @@
-Release notes for v0.1-7912
+Release notes for v0.1-7979
 
-//(UPDATE: 22/Aug/2013: patched the pre-requisite RPMs only to v0.1-7972 with the only difference being fixes to the offline install scripts). The github source code will be updated normally with the Sep release.)//
+//(UPDATE: 23/Aug/2013: patched from v0.1-7912 due to INF-2156 and INF-1817 below.)//
 
 **Note breaking changes below, under INF-2102, and "Breaking Changes" subsection 
 
@@ -17,6 +17,7 @@ New functionality and technology upgrades:
 # (INF-1229) Added the capabilty to create "reference" shares that point to JSON documents elsewhere in the system (eg can write a custom job to generate aliases and then use a reference share to point to that).
 
 Bug fixes and improvements:
+# (INF-2156) Fixed bug where in some circumstances submitting a Hadoop job in Hadoop local mode failed
 # (INF-2137) Fixed widget bug where refreshing the communities/sources in the source manager with the event graph open would generate a "pass all" GUI filter 
 # (INF-2133) Weekly document count update script: fixed some MongoDB 2.4.x compatibility issues
 # (INF-2131) S3 directories are now parsed recursively vs 1 one big list (reduces impact of "first 1000 files/dir only" bug)
@@ -35,6 +36,7 @@ Bug fixes and improvements:
 # (INF-2053): Fixed rc.local symbolic links in latest Infinit.e Amazon Linux AMI
 # (INF-2051): Allow sentiment to be outside the range -1,1 (eg Salience via datasift seems to be in a much widget range, not sure what but have seen values like -15)
 # (INF-2024) Added a "copy widget" function to the widget uploader
+# (INF-1817) Added offline install support for RedHat/CentOS 6 (Hadoop installer still doesn't work offline in CentOS 6)
 
 **Breaking Changes:**
 
