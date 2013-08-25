@@ -1,6 +1,6 @@
-Release notes for v0.1-7979
+Release notes for v0.1-7991
 
-//(UPDATE: 23/Aug/2013: patched from v0.1-7912 due to INF-2156 and INF-1817 below.)//
+//(UPDATE: 25/Aug/2013: patched from v0.1-7912 via INF-v0.1-7979 due to INF-2160, INF-2156 and INF-1817 described below.)//
 
 **Note breaking changes below, under INF-2102, and "Breaking Changes" subsection 
 
@@ -17,6 +17,7 @@ New functionality and technology upgrades:
 # (INF-1229) Added the capabilty to create "reference" shares that point to JSON documents elsewhere in the system (eg can write a custom job to generate aliases and then use a reference share to point to that).
 
 Bug fixes and improvements:
+# (INF-2160) Seeing intermittent (harvester) AuthUtils.isAdmin() errors on single node AMIs, temp workaround for harvest.security==false, allow "file://" access from FileHarvester. Needs further investigation.
 # (INF-2156) Fixed bug where in some circumstances submitting a Hadoop job in Hadoop local mode failed
 # (INF-2137) Fixed widget bug where refreshing the communities/sources in the source manager with the event graph open would generate a "pass all" GUI filter 
 # (INF-2133) Weekly document count update script: fixed some MongoDB 2.4.x compatibility issues
