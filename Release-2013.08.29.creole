@@ -4,4 +4,6 @@ New functionality and technology upgrades:
 # None
 
 Bug fixes and improvements:
-# (INF-XXX) XXX
+# (INF-2180) Fixed GUI framework bug where dragging a 5th widget into the workspace prevented the replaced widget from working
+# (INF-2177) Fixed Hadoop bug where attempt to force local_mode plugins to use InfiniteMongoInputFormat instead forced it to use MongoInputFormat (which doesn't work for some reason)
+# (INF-2173) Fixed RSS searchConfig bug that stopped it from working if any of the URLs were set to collect in addition to acting as link sets
