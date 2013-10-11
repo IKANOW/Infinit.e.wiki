@@ -1,6 +1,7 @@
 Release notes for v0.2-805 (pre-install: v0.2-61) (note the change in version format, this is due to a recent move from SVN to git - the version number is now a build number).
 
 New functionality and technology upgrades:
+# INF-2200: "Shares: allow local file references (admin only)"
 # INF-2183: "Harvester: date parsing improvements (support Excel dates and also some natural language support)"
 # INF-2182: "UI infrastructure: as a foreign user, I would like a localization infrastructure in place across the main GUI, management framework, GUI utilities, and widgets" (built outline framework for manager, filled in with source editor only)
 # INF-2177: "Plugin manager: broke it with max splits set to INT_MAX"
