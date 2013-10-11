@@ -10,6 +10,8 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
+[Release v0.2.805 - 2013-10-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.10.10) - October 2013 release: [alpha release of new source pipeline harvest process](https://ikanow.jira.com/wiki/display/INFAPI/Source+Pipeline+Documentation)
+
 [Release v0.1.8009 - 2013-08-29](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.08.29) - September 2013 release, minor bug fixes only.
 
 [Release-v0.1.7991 - 2013-08-13](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.08.13) - August 2013 release, highlights: [Ability to harvest directly from shares or custom task results](https://ikanow.jira.com/wiki/display/INFAPI/Using+the+File+Harvester), [A better debug environment within the Plugin Manager](https://ikanow.jira.com/wiki/display/INFAPI/GUI+Utilities+-+Plugin+Manager), [A new less intrusive administrator account type](https://ikanow.jira.com/wiki/display/INFAPI/Infinit.e.Manager+-+People) (beta). **Note includes a breaking change to the uploaded Hadoop JARs requiring their recompilation, details inside.**
