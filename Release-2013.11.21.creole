@@ -1,0 +1,27 @@
+Release notes for v0.2-835.
+
+New functionality and technology upgrades:
+# INF-2277: Index engine will read a custom config (/etc/sysconfig/infinite-index-engine-custom) to allow deployers more fine-grained control over elasticsearch memory usage
+# INF-2271: Added an export to CSV for entity significance/sentiment widgets
+# INF-2262: Harvesters now have a max time (defaults to 25 minutes) after which it will restart (setting all unfinished sources' status to success_iteration) 
+# INF-2235: Improved the KML viewing options in the map widget
+# INF-2223: Continuing work on Beta "source pipeline" enhancements
+# INF-2089: Add "parentTree" to communities, provide a flag ("searchParent") to social/share/search that will check listed communities //and their parents//
+# INF-1909: Improved shard key for larger deployments
+
+Bug fixes and improvements:
+# INF-2283: Improved error handling for xpath-extracted fields
+# INF-2279: Fixed bug in weekly entity frequency synchronization batch job
+# INF-2272: Fix community overlap test between sources and extractors/shares/etc for multiple source communities (config/source/test now adds the personal community to the source list to let extractors know it is a test; otherwise multiple communities are not currently supported in sources)
+# INF-2278: Added a tomcat6 watchdog running every minute
+# INF-2264: Added a flag ("c") that will cause multiple regex/xpath fields with the same name to be chained rather than run independently on the doc's full text
+# INF-2257: Made query coverage more robust to incorrect document counts across communities (could previously result in artefacts like negative query coverage %)
+# INF-2256: Delete tomcat6's work directory when updating the interface engine (occasionally the manager doesn't serve the right JSPs after an RPM update)
+# INF-2249: Fixed old bug in background association aggregation
+# INF-2246: The OSS widgets' URLs are now reset back to their defaults each time the interface-engine RPM is updated (means you can safely overwrite them with a share eg containing interim fixes)
+# INF-2242: Fixed bug in KML loading code in the map widget
+# INF-2239: Re-enabled mongodb->elasticsearch synchronization (deleted indexed docs that aren't in the DB) and made daily
+# INF-2234: Fixed "bulk add user to community" bug in source manager
+# INF-2196: S3 backups now workaround Amazon's 5GB limit, backup filenames now contain the cluster name making it easier to expunge specific clusters' backups
+# INF-2114: Disabled elasticsearch->mongodb synchronization (deleted stored docs that aren't in the index)
+# INF-1687: Remove entities with indexes that are too long (>512 characters) before aggregation
