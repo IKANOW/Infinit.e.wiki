@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release v0.2.850 - 2013-12-16](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.08.13) - December 2013 release, minor bug fixes only, **plus one major bug fix for an issue that only affects new instances built from the November release**. **Note includes a minor breaking change to _"pipeline"_ sources that used the field "docGeo", which has been renamed "geotag".**
+[Release v0.2.850 - 2013-12-16](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.12.16) - December 2013 release, minor bug fixes only, **plus one major bug fix for an issue that only affects new instances built from the November release**. **Note includes a minor breaking change to _"pipeline"_ sources that used the field "docGeo", which has been renamed "geotag".**
 
 [Release v0.2.835 - 2013-11-21](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.11.21) - November 2013 release, minor bug fixes and enhancements only
 
