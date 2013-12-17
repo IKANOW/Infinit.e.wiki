@@ -1,0 +1,10 @@
+Release notes for v0.2-850.
+
+**Note: minor breaking change below, under INF-2252**
+
+Bug fixes and improvements:
+# INF-2338: In the shard scheme introduced in Nov release, source/document deletion/updating stopped working (the deletion involved trying to modify a shard key). The Dec release fixes this.
+# INF-2335: Fixed bug where background aggregation could spin trying to remove an entity (under some undefined/race-condition circumstances)
+# INF-2319: Source pipeline tweak: entity/association "iterateOver" didn't support dot notation: fixed.
+# INF-2252: Source pipeline tweak: document geo-tagging now renamed from "docGeo" to "geotag" **(Note: minor breaking change, need to rename field in any sources that currently use "docMetadata" pipeline element)**.
+# INF-2206/INF-2201: Improved tomcat support for Amazon SSL termination (now can redirect from port 80 to port 443 across terminating Amazon load balancers)
