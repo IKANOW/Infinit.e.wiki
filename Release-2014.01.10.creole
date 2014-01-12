@@ -1,5 +1,7 @@
 Release notes for v0.2-XXX.
 
+TODO: note about hadoop installer, since it contains 2 improvements: python removal code (WHICH INF IS THAT) and remove old mongo library
+
 New functionality and technology upgrades:
 # INF-2356: A set of Hadoop improvements: support for variable reducers, text file output format to HDFS, and different intermediate mapper key/value classes
 # INF-2295, INF-2350: Bulk suspend and resume for sources (plus added SUSPENDED tag to source editor)
