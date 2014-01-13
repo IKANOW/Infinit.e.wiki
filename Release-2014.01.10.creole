@@ -6,9 +6,7 @@ Release notes for v0.2-876.
 
 **The Hadoop installer is normally installed to both API and DB nodes.**
 
-**Note: it is recommended to use "yum.ikanow.com" instead of "www.ikanow.com" for YUM repository URLs moving forwards.** [[https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+troubleshooting+knowledgebase#Infinit.e-troubleshootingknowledgebase-Installationvia"yum"nolongerworks!|(details)]]
-
-[[www.bbc.com|BBC]]
+**Note: it is recommended to use "yum.ikanow.com" instead of "www.ikanow.com" for YUM repository URLs moving forwards.** [[(details)|https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+troubleshooting+knowledgebase#Infinit.e-troubleshootingknowledgebase-Installationvia"yum"nolongerworks!]]
 
 New functionality and technology upgrades:
 # INF-2356: A set of Hadoop improvements: support for variable reducers, text file output format to HDFS, and different intermediate mapper key/value classes
