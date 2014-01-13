@@ -1,8 +1,11 @@
-Release notes for v0.2-XXX.
+Release notes for v0.2-876.
 
-TODO: note about hadoop installer, since it contains 2 improvements: python removal code (INF-2363) and remove old mongo library (INF-235)
+***Note: it is recommended to upgrade infinit.e-hadoop-installer-online/infinit.e-hadoop-installer-offline in addition to the usual 3 RPMs, it has had 2 fixes applied:
+# INF-2363: workaround for memory leak in Cloudera's manager agents
+# INF-2356: removed old mongodb JAR that was missing some methods in commonly used classes like BasicDBObject, which could cause incompatibilities
+Note that the Hadoop installer is normally installed to both API and DB nodes***
 
-TODO: note about yum repo?
+**Note: it is recommended to use "yum.ikanow.com" instead of "www.ikanow.com" for YUM repository URLs moving forwards. [details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+troubleshooting+knowledgebase#Infinit.e-troubleshootingknowledgebase-Installationvia"yum"nolongerworks!)**
 
 New functionality and technology upgrades:
 # INF-2356: A set of Hadoop improvements: support for variable reducers, text file output format to HDFS, and different intermediate mapper key/value classes
@@ -12,7 +15,6 @@ New functionality and technology upgrades:
 # INF-2138: Source pipeline continuing enhancements: can now make URL requests from file/DB harvesters
 # INF-2132: Working beta support for ingestion of results of custom tables, including running the custom table multiple times
 # INF-1694: The community 1-click source importer Chrome extension is now available from the Chrome web store
-# INF-XXX: XXX
 
 Bug fixes and improvements:
 # INF-2349, INF-2374: Logging improvements in the harvester and query API
@@ -25,4 +27,3 @@ Bug fixes and improvements:
 # INF-2300: The API now prevents you from publishing a redacted (private) source, losing the redacted information
 # INF-2195: Deleting a community now also deletes custom plugins associated with that community, also in progress sources and plugins are now not deleted
 # INF-1906: Improved "forgotten password" functionality
-# INF-XXX: XXX
