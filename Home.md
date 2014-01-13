@@ -2,7 +2,7 @@ Welcome to the Infinit.e github wiki!
 
 The web site describing the open source Infinit.e platform is [here](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview). Our developer forums are [here](http://developer.ikanow.com/forum).
 
-This includes instructions for using yum to download the binaries generated from the sources maintained here: [yum install details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading+and+installing+the+platform). ** Note the recommended URLs for the yum repositories have changed as of Jan 2014, use "yum.ikanow.com/<REPO>" instead of "www.ikanow.com/<REPO>".**
+This includes instructions for using yum to download the binaries generated from the sources maintained here: [yum install details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading+and+installing+the+platform). **Note the recommended URLs for the yum repositories have changed as of Jan 2014, use "yum.ikanow.com/<REPO>" instead of "www.ikanow.com/<REPO>".**
 
 The latest binaries are hosted [here](http://www.ikanow.com/?page_id=9787). An archive of all old releases (starting Jan 2013) is [here](https://ikanow.jira.com/builds/browse/label/release).
 
@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release v0.2.876 - 2014-01-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.01.10) - January 2014 release, minor bug fixes and enhancements only, ** Note it is recommended to upgrade infinit.e-hadoop-installer in addition to the usual 3 RPMs.**
+[Release v0.2.876 - 2014-01-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.01.10) - January 2014 release, minor bug fixes and enhancements only, **Note it is recommended to upgrade infinit.e-hadoop-installer in addition to the usual 3 RPMs.**
 
 [Release v0.2.850 - 2013-12-16](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.12.16) - December 2013 release, minor bug fixes only, **plus one major bug fix for an issue that only affects new instances built from the November release**. **Note includes a minor breaking change to _"pipeline"_ sources that used the field "docGeo", which has been renamed "geotag".**
 
