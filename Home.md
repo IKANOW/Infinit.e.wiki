@@ -2,7 +2,7 @@ Welcome to the Infinit.e github wiki!
 
 The web site describing the open source Infinit.e platform is [here](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview). Our developer forums are [here](http://developer.ikanow.com/forum).
 
-This includes instructions for using yum to download the binaries generated from the sources maintained here: [yum install details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform). **Note the recommended URLs for the yum repositories have changed as of Jan 2014, use "yum.ikanow.com/<REPO>" instead of "www.ikanow.com/<REPO>".**
+This includes instructions for using yum to download the binaries generated from the sources maintained here: [yum install details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform). **Note the recommended URLs for the yum repositories have changed as of Jan 2014, use "yum.ikanow.com" in the URLs in repo files.**
 
 The latest binaries are hosted [here](http://www.ikanow.com/?page_id=9787). An archive of all old releases (starting Jan 2013) is [here](https://ikanow.jira.com/builds/browse/label/release).
 
