@@ -1,6 +1,8 @@
 Release notes for v0.2-XXX.
 
-TODO: note about hadoop installer, since it contains 2 improvements: python removal code (WHICH INF IS THAT) and remove old mongo library
+TODO: note about hadoop installer, since it contains 2 improvements: python removal code (INF-2363) and remove old mongo library (INF-235)
+
+TODO: note about yum repo?
 
 New functionality and technology upgrades:
 # INF-2356: A set of Hadoop improvements: support for variable reducers, text file output format to HDFS, and different intermediate mapper key/value classes
@@ -17,6 +19,7 @@ Bug fixes and improvements:
 # INF-2369: Periodic sources are now rebalanced to prevent spikes of harvester activity
 # INF-2368: Upgraded to newer MapQuest Flash API, supports HTTPS
 # INF-2367: Support for private sources in the new pipeline format
+# INF-2363: Workaround for memory leak in Cloudera utilities (restart agent every hour)
 # INF-2356: Harvester bugs: distributed processing fix, pipeline fix for harvester timeout (unprocessed docs were being extracted)
 # INF-2331: Improvements to CSV handling
 # INF-2300: The API now prevents you from publishing a redacted (private) source, losing the redacted information
