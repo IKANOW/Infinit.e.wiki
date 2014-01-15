@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release v0.2.876 - 2014-01-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.01.10) - January 2014 release, minor bug fixes and enhancements only, **Note it is recommended to upgrade infinit.e-hadoop-installer in addition to the usual 3 RPMs.**
+[Release v0.2.876 - 2014-01-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.01.10) - January 2014 release, minor bug fixes and enhancements only, **Note it is recommended to upgrade infinit.e-hadoop-installer in addition to the usual 3 RPMs. There is also a minor breaking change to the custom job query format - see link.**
 
 [Release v0.2.850 - 2013-12-16](https://github.com/IKANOW/Infinit.e/wiki/Release-2013.12.16) - December 2013 release, minor bug fixes only, **plus one major bug fix for an issue that only affects new instances built from the November release**. **Note includes a minor breaking change to _"pipeline"_ sources that used the field "docGeo", which has been renamed "geotag".**
 
