@@ -33,4 +33,4 @@ Bug fixes and improvements:
 
 **Breaking Changes:**
 
-# (INF-2356): The old style combined query/options format is no longer supported. You should change any jobs that use this to the new style format. See [[https://ikanow.jira.com/wiki/display/INFAPI/Custom+-+Map+Reduce+-+Schedule+Job|here]] for the new (and old formats).
+# (INF-2356): The old style combined query/options format is no longer supported. You should change any jobs that use this to the new style format. See [[here|https://ikanow.jira.com/wiki/display/INFAPI/Custom+-+Map+Reduce+-+Schedule+Job]] for the new (and old formats).
