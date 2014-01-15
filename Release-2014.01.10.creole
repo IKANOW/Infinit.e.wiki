@@ -1,8 +1,10 @@
 Release notes for v0.2-876.
 
+**Note breaking changes below, under INF-2356, and "Breaking Changes" subsection**
+
 **Note 1: it is recommended to upgrade infinit.e-hadoop-installer-online/infinit.e-hadoop-installer-offline in addition to the usual 3 RPMs, it has had 2 fixes applied:**
 # INF-2363: workaround for memory leak in Cloudera's manager agents
-# INF-2356: removed old mongodb JAR that was missing some methods in commonly used classes like BasicDBObject, which could cause incompatibilities.
+# INF-2356: removed old mongodb JAR that was missing some methods in commonly used classes like BasicDBObject, which could cause incompatibilities. **(Note: breaking change: need to modify some old style query formats, see below)**
 
 **The Hadoop installer is normally installed to both API and DB nodes.**
 
@@ -28,3 +30,7 @@ Bug fixes and improvements:
 # INF-2300: The API now prevents you from publishing a redacted (private) source, losing the redacted information
 # INF-2195: Deleting a community now also deletes custom plugins associated with that community, also in progress sources and plugins are now not deleted
 # INF-1906: Improved "forgotten password" functionality
+
+**Breaking Changes:**
+
+# (INF-2356): The old style combined query/options format is no longer supported. You should change any jobs that use this to the new style format. See [here](https://ikanow.jira.com/wiki/display/INFAPI/Custom+-+Map+Reduce+-+Schedule+Job) for the new (and old formats).
