@@ -1,4 +1,4 @@
-Release notes for v0.2-880. (previously 876 - needed to patch because of INF-2361)
+Release notes for v0.2-882. (previously 876 - needed to patch because of INF-2361)
 
 **Note breaking changes below, under INF-2356, and "Breaking Changes" subsection**
 
