@@ -1,9 +1,10 @@
-Release notes for v0.2-876.
+Release notes for v0.2-880. (previously 876 - needed to patch because of INF-2361)
 
 **Note breaking changes below, under INF-2356, and "Breaking Changes" subsection**
 
 **Note 1: it is recommended to upgrade infinit.e-hadoop-installer-online/infinit.e-hadoop-installer-offline in addition to the usual 3 RPMs, it has had 2 fixes applied:**
 # INF-2363: workaround for memory leak in Cloudera's manager agents
+# INF-2361: removing the mongodb JAR (see INF-2356) meant that our old version of mongo-hadoop was no longer compatible with the mongodb driver - this has been fixed, but requires recompilation of all custom JARs.
 # INF-2356: removed old mongodb JAR that was missing some methods in commonly used classes like BasicDBObject, which could cause incompatibilities. **(Note: breaking change: need to modify some old style query formats, see below)**
 
 **The Hadoop installer is normally installed to both API and DB nodes.**
@@ -34,3 +35,5 @@ Bug fixes and improvements:
 **Breaking Changes:**
 
 # (INF-2356): The old style combined query/options format is no longer supported. You should change any jobs that use this to the new style format. See [[here|https://ikanow.jira.com/wiki/display/INFAPI/Custom+-+Map+Reduce+-+Schedule+Job]] for the new (and old formats).
+
+# INF-2361: removing the mongodb JAR (see INF-2356) meant that our old version of mongo-hadoop was no longer compatible with the mongodb driver - this has been fixed, but requires recompilation of all custom JARs.
