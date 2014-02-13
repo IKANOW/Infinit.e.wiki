@@ -1,0 +1,15 @@
+Release notes for v0.2-XXX.
+
+**Note 1: it is recommended to upgrade infinit.e-db-instance, which contains a workaround for a [[known MongoDB bug|https://jira.mongodb.org/browse/SERVER-7008]]**
+
+It is possible to upgrade without interrupting any running databases as follows (on each API and DB node):
+```
+yumdownloader infinit.e-db-instance
+rpm --noscripts infinit.e-db-instance*.rpm
+```
+
+New functionality and technology upgrades:
+# INF-XXX: XXX
+
+Bug fixes and improvements:
+# INF-XXX XXX
