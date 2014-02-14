@@ -11,19 +11,23 @@ rpm --noscripts infinit.e-db-instance*.rpm
 New functionality and technology upgrades:
 # INF-2361: Further improvements to Hadoop performance (includes "$srctags" query field to enable fast querying over "static" tags)
 # INF-2383: Major improvements to the source builder - added document splitter, web-link following for file/DB sources, execution criteria, and a convert-to-new-format button in the Source Editor.
-# INF-2347: New (backwards compatible) header format for widgets
-
+# INF-2347, INF-2451: New (backwards compatible) header format for widgets
 
 Bug fixes and improvements:
+# INF-2454: Added horizontal slider component to the widget library
 # INF-2445: Flex (main) GUI URL encoder didn't work with non-ASCII encodings
+# INF-2433, INF-2392: Changed Map widget KML layers to display communities
 # INF-2439: The source editor was (incorrectly) URL decoding source JSON which caused problems if certain characters appeared in the source (eg %) - fixed
 # INF-2438: File view handler API didn't support new "pipeline sources"
 # INF-2417: Added (very simple) "select all" in the Manager webapp
 # INF-2434, INF-2400: Fix for community invite bug (manual join breaks, admin token not always used)
 # INF-2396: Support oddly encoded chars in JSON (eg "s from Macs)
+# INF-2395: Couple of Hadoop improvements: better error handling, ability to stop running jobs from API/GUI
 # INF-2389: Fix to GUI RSS output: now supports the "displayUrl" field
 # INF-2380: Add current username to manager header so I know who I am logged in as
 # INF-2369: Added a script to smooth out lower frequency sources, to avoid them getting "clumped" together
 # INF-2356: Custom processing now supports configurable number of reducers
+# INF-2344: Workaround for [[MongoDB bug|https://jira.mongodb.org/browse/SERVER-7008]] - sets a new flag, only works for 2.4+
+# INF-2297: Search shares permission errors
 # INF-2235: Improved KML handling in the map widget
 
