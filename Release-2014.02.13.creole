@@ -1,4 +1,4 @@
-Release notes for v0.2-XXX.
+Release notes for v0.2-911.
 
 **Note 1: it is recommended to upgrade infinit.e-db-instance, which contains a workaround for a [[known MongoDB bug|https://jira.mongodb.org/browse/SERVER-7008]]**
 
