@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release v0.2.911 2014-02-13](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.02.13) - February 2014 release, minor bug fixes and enhancements (source builder improvements, hadoop performance) **Note it is recommended to upgrade the DB RPM in addition to the usual 3 RPMs, this can be done without restarting the DB as described in the release page.**
+[Release v0.2.911 2014-02-13](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.02.13) - February 2014 release, minor bug fixes and enhancements (source builder improvements, Hadoop performance). **Note it is recommended to upgrade the DB RPM in addition to the usual 3 RPMs, this can be done without restarting the DB as described in the release page.**
 
 [Release v0.2.882 - 2014-01-10](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.01.10) - January 2014 release, minor bug fixes and enhancements only, **Note it is recommended to upgrade infinit.e-hadoop-installer in addition to the usual 3 RPMs. a breaking change to the uploaded Hadoop JARs requiring their recompilation, and a minor breaking change to the custom job query format - see details inside.**
 
