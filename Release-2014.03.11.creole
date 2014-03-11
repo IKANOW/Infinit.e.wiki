@@ -1,0 +1,7 @@
+Release notes for v0.2-942.
+
+New functionality and technology upgrades:
+# INF-XXX: YYY
+
+Bug fixes and improvements:
+# INF-XXX: YYY
