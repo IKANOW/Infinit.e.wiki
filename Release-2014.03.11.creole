@@ -1,7 +1,17 @@
 Release notes for v0.2-942.
 
 New functionality and technology upgrades:
-# INF-XXX: YYY
+# INF-2479: Provided a beta interface in the source builder to access the results of custom plugins and already ingested sources
+# INF-2469: Allow custom analytics to read JSON/XML/CSV data directly from the HDFS filesytem, using directory names to dictate access controls
+# INF-2399: Provide overall support for using custom results and document sources as caches in custom plugins, and explicit support for doing it in the hadoop/javascript engine
+# INF-1547: Can now run custom plugins vs full Infinit.e queries (including text searches backed by Lucene)
 
 Bug fixes and improvements:
-# INF-XXX: YYY
+# INF-2513: If uploading a JSON share just to your personal commmunity then it didn't get endorsed (which meant manually uploaded "personal sandbox" aliases didn't work until you shared them with a different community)
+# INF-2498, INF-2488: Improved the efficiency of searches on larger documents (with ~300KB docs, a single user could swamp the default API heap size)
+# INF-2497: Some performance improvements for larger (in terms of number of fields) JSON/XML objects 
+# INF-2487: Fixed bug where the (beta) source.distributionFactor parameter was not copied from the source pipeline ("harvest" parameters element) into the source main body and was therefore ignored.
+# INF-2486: Fixed some typos/bugs in the old->new source converter ("Convert" button in the Source Editor GUI)
+# INF-2483: Fixed a bug in the harvester which meant that the first ent/assoc with a top level "iterateOver" field might be discarded (depending on various other factors)
+# INF-2459: Added a "remember me" to the main GUI allowing saving the username (not password)
+# INF-2449: Some minor Java driver enhancements (cookie accessor, entity suggest driver support)
