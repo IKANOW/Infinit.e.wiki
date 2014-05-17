@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-**v0.3 coming in May 2014 - will feature elasticsearch-1.0 and a major new (beta) Kibana/logstash integration. Stay tuned!**
+**v0.3 now available in the yum repo, including elasticsearch-1.0 and a major new (beta) Kibana/logstash integration. Source code release and documentation imminent!**
 
 [Release v0.2.942 2013-03-11](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.03.11) - March 2014 release, highlights: Ability to join efficiently data from custom analytics/document sources, with either [new custom plugins, particularly using the built-in Hadoop/javascript scripting engine](https://ikanow.jira.com/wiki/display/INFAPI/Javascript+Engine+for+Plugin+Manager) or [new sources](https://ikanow.jira.com/wiki/display/INFAPI/Lookup+tables). [Ability to read directly from HDFS in custom plugins](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide#HadoopPluginGuide-ReadingFromFiles-AdvancedTopics).
 
