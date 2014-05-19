@@ -18,7 +18,13 @@ New functionality and technology upgrades:
 
 # INF-2544: A new xpath flag ("g") in "Content Metadata" (contentMeta) harvest pipeline elements, which converts HTML tables into JSON arrays.
 
+# INF-2541: Bug fix for association date queries
+
 # INF-2533: Support for a new "record" JSON object type (much more lightweight than documents), ingested via the [[logstash|http://www.elasticsearch.org/overview/logstash/]] interface and searchable/visualized via [[Kibana|http://www.elasticsearch.org/overview/kibana/]], available as a widget.
+
+# INF-2269: Tags were being written and queried with case sensitivity, from now on, all tags are converted to lower case (the queries are still case sensitive). Old tags are left case sensitive (unless re-indexed)
+
+# INF-2121: Support for an incremental map/reduce mode for custom jobs where the old records (from previous runs) are preserved, and new records with the same key result in an extra reduce step enabling the 2 records to be merged.
 
 ** Note 2: For Amazon AWS users (with >1 node), it is recommended to update the infinit.e-db-instance RPM to address INF-2601 (see below).
 
@@ -27,7 +33,7 @@ It is possible to upgrade without interrupting any running databases as follows 
 yumdownloader infinit.e-db-instance
 rpm --noscripts infinit.e-db-instance*.rpm
 ```
- 
+
 Bug fixes and improvements: 
 
 # INF-2601: There is a trickier bug in Amazon MongoDB installation scripts where the order of the config DBs can change when config DB nodes are changed (but MongoDB requires them to be in the same order). This issue covers a simple workaround, where you can create a file called /opt/db-home/config_ips_override that can contain a space-separated list of nodes (//not// node:ports) that will then be used to order the nodes.
