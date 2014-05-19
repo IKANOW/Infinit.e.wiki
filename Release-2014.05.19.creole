@@ -25,15 +25,30 @@ rpm --noscripts infinit.e-db-instance*.rpm
 New functionality and technology upgrades:
 
 # INF-2544: A new xpath flag ("g") in "Content Metadata" (contentMeta) harvest pipeline elements, which converts HTML tables into JSON arrays.
+# INF-2539: Created REST call for reverse geo-coding (named geographic features from lat/long)
+# INF-2535: REST API document/get call did not support admin cookie (required community membership)
 # INF-2533: Support for a new "record" JSON object type (much more lightweight than documents), ingested via the [[logstash|http://www.elasticsearch.org/overview/logstash/]] interface and searchable/visualized via [[Kibana|http://www.elasticsearch.org/overview/kibana/]], available as a widget.
+# INF-2461: Update to elasticsearch 1.0 as the default version (the Infinit.e engine is still compatible with 0.19 for now)
+# INF-2200: Added PDF support to our AlchemyAPI and Boilerpipe extractors.
 # INF-2121: Support for an incremental map/reduce mode for custom jobs where the old records (from previous runs) are preserved, and new records with the same key result in an extra reduce step enabling the 2 records to be merged.
+# INF-955: Support for an efficient date query in custom plugins, "tmin" and "tmax" - these dates can also be simple relative data ("now", "now-4d", etc). Only applies to MongoDB queries, not Infinit.e-style ones (which already has a relative date query element).
 
 Bug fixes and improvements: 
 
-# INF-2601: There is a trickier bug in Amazon MongoDB installation scripts where the order of the config DBs can change when config DB nodes are changed (but MongoDB requires them to be in the same order). This issue covers a simple workaround, where you can create a file called /opt/db-home/config_ips_override that can contain a space-separated list of nodes (//not// node:ports) that will then be used to order the nodes.
+# INF-2601: There is a tricky bug in Amazon MongoDB installation scripts where the order of the config DBs can change when config DB nodes are changed (but MongoDB requires them to be in the same order). This issue covers a simple workaround, where you can create a file called /opt/db-home/config_ips_override that can contain a space-separated list of nodes (//not// node:ports) that will then be used to order the nodes.
 # INF-2593: Removed "Welcome" from manager GUI header (to make localization easy)
+# INF-2574: Fixed bug in file harvester element, reading from custom records, where documents at the edge of MongoDB chunks were being missed.
+# INF-2568: Added Java driver support for add/remove users
+# INF-2557: In standalone mode (testing sources) don't cache custom extractors
+# INF-2555: Overwrite source JSON with community _ids when testing (otherwise behavior could be confusing when changing source community without saving)
 # INF-2543: Fix bug for communities, where number of members wasn't being incremented when an administrator added a user.
+# INF-2542: Under some circumstances (general metadata with fields of the same name) entity and association queries were failing
 # INF-2541: Bug fix for association date queries
+# INF-2495: In manual association mode, when iterating over entity types, "$"s in the entity strings were treated as substitution variables
+# INF-2508, INF-2481: Workaround for unqualified MongoDB bug - sometimes chunks weren't being created correctly for the output of custom jobs - as a workaround the sharding is now applied only after the results are written.
+# INF-2530: The first time a source is tested from a web browser, the results pop-up is blocked - previously a confusing error message was generated - now better wording has been substituted.
+# INF-2522: Trimmed community tags (trailing/leading spaces)
 # INF-2490: In "Follow Web Links" (links) harvest pipeline element, "stop on deduplicate" setting failed if there were more than "max docs" to harvest (didn't go into success_iteration mode)
+# INF-2413: In community manager, add/edit members didn't support multiple pages
 # INF-2269: Tags were being written and queried with case sensitivity, from now on, all tags are converted to lower case (the queries are still case sensitive). Old tags are left case sensitive (unless re-indexed)
 
