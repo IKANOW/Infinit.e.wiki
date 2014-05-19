@@ -14,5 +14,27 @@ If upgrading existing nodes and moving to elasticsearch 1.0 (which is recommende
 # [[Upgrade as per usual|https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform#Infinit.e-downloading,installing,andmaintainingtheplatform-Upgradingthesoftware-Internetconnected]] ("yum upgrade infinit.e-config infinit.e-db-instance infinit.e-index-engine infinit.e-processing-engine infinit.e-interface-engine")
 # Install the new "record engine" RPM (yum install infinit.e-record-engine)
 
+New functionality and technology upgrades:
 
-TODO
+# INF-2544: A new xpath flag ("g") in "Content Metadata" (contentMeta) harvest pipeline elements, which converts HTML tables into JSON arrays.
+
+# INF-2533: Support for a new "record" JSON object type (much more lightweight than documents), ingested via the [[logstash|http://www.elasticsearch.org/overview/logstash/]] interface and searchable/visualized via [[Kibana|http://www.elasticsearch.org/overview/kibana/]], available as a widget.
+
+** Note 2: For Amazon AWS users (with >1 node), it is recommended to update the infinit.e-db-instance RPM to address INF-2601 (see below).
+
+It is possible to upgrade without interrupting any running databases as follows (on each API and DB node):
+```
+yumdownloader infinit.e-db-instance
+rpm --noscripts infinit.e-db-instance*.rpm
+```
+ 
+Bug fixes and improvements: 
+
+# INF-2601: There is a trickier bug in Amazon MongoDB installation scripts where the order of the config DBs can change when config DB nodes are changed (but MongoDB requires them to be in the same order). This issue covers a simple workaround, where you can create a file called /opt/db-home/config_ips_override that can contain a space-separated list of nodes (//not// node:ports) that will then be used to order the nodes.
+
+# INF-2543: Fix bug for communities, where number of members wasn't being incremented when an administrator added a user.
+
+# INF-2593: Removed "Welcome" from manager GUI header (to make localization easy)
+
+# INF-2490: In "Follow Web Links" (links) harvest pipeline element, "stop on deduplicate" setting failed if there were more than "max docs" to harvest (didn't go into success_iteration mode)
+
