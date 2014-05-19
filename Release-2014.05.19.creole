@@ -2,16 +2,16 @@ Release notes for v0.3-996
 
 **Note 1: The default elasticsearch version is now 1.0, which is not backwards compatible with version 0.19 (our prevous default version). However Infinit.e v0.3 is compatible with either (apart from the new records engine RPM, which requires 1.0).**
 
-To create a new API node that will form part of a legacy cluster, use "sh install.sh apinode" instead of "sh install.sh apinode_latest" while [[https://ikanow.jira.com/wiki/display/INFOSS/1+-+infinit.e-platform.prerequisites.online+or+.offline|installing the pre-requisites]]. //From v0.3 onwards you can also hardwire the version to be installed in your scripts using apinode_v0.1, apinode_v0.2, apinode_v0.3.//
+To create a new API node that will form part of a legacy cluster, use "sh install.sh apinode" instead of "sh install.sh apinode_latest" while [[installing the pre-requisites|https://ikanow.jira.com/wiki/display/INFOSS/1+-+infinit.e-platform.prerequisites.online+or+.offline]]. //From v0.3 onwards you can also hardwire the version to be installed in your scripts using apinode_v0.1, apinode_v0.2, apinode_v0.3.//
 
 When upgrading existing nodes and remaining at elasticsearch 0.19, the only extra step required is to upgrade infinit.e-index-engine //before// other other RPMs.
 
 If upgrading existing nodes and moving to elasticsearch 1.0 (which is recommended), the suggested process is as follows:
 # Stop tomcat6-interface-engine, infinit.e-processing-engine, and infinit.e-index-engine on all API nodes
-# Copy [[https://bitbucket.org/ikanow/ikanow_infinit.e-preinstall/src/221c40abfda4ed3109c4a36f04e1491656e53c2d/infinit.e-platform.prerequisites/SOURCES/infinit.e-platform.prerequisites/mnt/opt/infinite-install/etc/yum.repos.d/elasticsearch.repo?at=master|this repository]] into /etc/yum.repos.d on all API nodes
+# Copy [[this repository|https://bitbucket.org/ikanow/ikanow_infinit.e-preinstall/src/221c40abfda4ed3109c4a36f04e1491656e53c2d/infinit.e-platform.prerequisites/SOURCES/infinit.e-platform.prerequisites/mnt/opt/infinite-install/etc/yum.repos.d/elasticsearch.repo?at=master]] into /etc/yum.repos.d on all API nodes
 # Upgrade elasticsearch to 1.0 ("yum upgrade elasticsearch")
 # Upgrade infinit.e-index-engine ("yum upgrade infinit.e-index-engine")
-# [[https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform#Infinit.e-downloading,installing,andmaintainingtheplatform-Upgradingthesoftware-Internetconnected|Upgrade as per usual]] ("yum upgrade infinit.e-config infinit.e-db-instance infinit.e-index-engine infinit.e-processing-engine infinit.e-interface-engine")
+# [[Upgrade as per usual|https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform#Infinit.e-downloading,installing,andmaintainingtheplatform-Upgradingthesoftware-Internetconnected]] ("yum upgrade infinit.e-config infinit.e-db-instance infinit.e-index-engine infinit.e-processing-engine infinit.e-interface-engine")
 # Install the new "record engine" RPM (yum install infinit.e-record-engine)
 
 
