@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all releases:
 
-[Release v0.3.996](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.05.19) **v0.3 now available in the yum repo and github, including elasticsearch-1.0 and a major new (beta) Kibana/logstash integration. Documentation imminent!**
+[Release v0.3.996](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.05.19) May 2014, v0.3 - Major release of new functonality: Upgrade to elasticsearch 1.0; A new more lightweight [Record object](https://ikanow.jira.com/wiki/display/INFAPI/Record+objects), ingested via [Logstash](https://ikanow.jira.com/wiki/display/INFAPI/Logstash+extractor) and visualized via [Kibana](https://ikanow.jira.com/wiki/display/INFAPI/Record+Analyzer); A new [incremental Map/Reduce mode](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide) allowing modification of the data generated from previous runs. **This upgrade requires additional steps, details inside**
 
 [Release v0.2.942 2014-03-11](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.03.11) - March 2014 release, highlights: Ability to join efficiently data from custom analytics/document sources, with either [new custom plugins, particularly using the built-in Hadoop/javascript scripting engine](https://ikanow.jira.com/wiki/display/INFAPI/Javascript+Engine+for+Plugin+Manager) or [new sources](https://ikanow.jira.com/wiki/display/INFAPI/Lookup+tables). [Ability to read directly from HDFS in custom plugins](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide#HadoopPluginGuide-ReadingFromFiles-AdvancedTopics).
 
