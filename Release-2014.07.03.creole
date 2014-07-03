@@ -12,6 +12,7 @@ Bug fixes and improvements:
 # INF-2709: In offline installer, added support for >1 MongoDB config DB server
 # INF-2680: Modifications to source code to support JDK7
 # INF-2663: Fixed the "widget local" query infrastructure
+# INF-2608: Kibana: Added a community filter toggle to allow users a shortcut to view records on all available communities
 # INF-2498: Added graceful degradation for memory-heavy queries (returning lots of large docs)
 # INF-2407: The Community Manager page was not applying community attributes when creating a new community
 # INF-2646, INF-2645: Minor security and testing enhancements to logstash harvester
