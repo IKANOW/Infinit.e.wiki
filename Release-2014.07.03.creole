@@ -2,8 +2,15 @@ Release notes for v0.3-XXX
 
 New functionality and technology upgrades:
 
+# INF-2688: Added read/write vs read-only support for shares (API allows specification on a per community basis, GUI currently enforces read/write options across all shared communities)
 # INF-XXX: XXX
 
 Bug fixes and improvements: 
+
+# INF-2712: Fixes to the installation infrastructure to continue supporting EL5
+# INF-2710: Added support for SQL server JDBC in DB harvester
+# INF-2709: In offline installer, added support for >1 MongoDB config DB server
+# INF-2680: Modifications to source code to support JDK7
+# INF-2498: Added graceful degradation for memory-heavy queries (returning lots of large docs)
 
 # INF-XXX: XXX
