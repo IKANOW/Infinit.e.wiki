@@ -1,0 +1,9 @@
+Release notes for v0.3-XXX
+
+New functionality and technology upgrades:
+
+# INF-XXX: XXX
+
+Bug fixes and improvements: 
+
+# INF-XXX: XXX
