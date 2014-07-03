@@ -8,7 +8,9 @@ The latest binaries are hosted [here](http://www.ikanow.com/?page_id=9787). An a
 
 The web site describing the Infinit.e REST and Widget APIs is [here](https://ikanow.jira.com/wiki/display/INFAPI/Home).
 
-This page will contain details of all releases:
+This page will contain details of all (bi-monthly) releases:
+
+[Release v0.3.1014](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.07.03) - July 2014, highlights: [Read/write functionality for shares](https://ikanow.jira.com/wiki/display/INFAPI/Social+-+Share+-+Add+-+Community), [A few "self merge" mode for custom Hadoop plugins](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide)
 
 [Release v0.3.996](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.05.19) - May 2014, v0.3 - Major release of new functonality: Upgrade to elasticsearch 1.0; A new more lightweight [Record object](https://ikanow.jira.com/wiki/display/INFAPI/Record+objects), ingested via [Logstash](https://ikanow.jira.com/wiki/display/INFAPI/Logstash+extractor) and visualized via [Kibana](https://ikanow.jira.com/wiki/display/INFAPI/Record+Analyzer); A new [incremental Map/Reduce mode](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide) allowing modification of the data generated from previous runs. **This upgrade requires additional steps, details inside**
 
