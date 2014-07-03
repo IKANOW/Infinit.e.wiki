@@ -3,7 +3,7 @@ Release notes for v0.3-XXX
 New functionality and technology upgrades:
 
 # INF-2688: Added read/write vs read-only support for shares (API allows specification on a per community basis, GUI currently enforces read/write options across all shared communities)
-# INF-XXX: XXX
+# INF-2686: New custom map/reduce feature: can now include existing records in tasks (eg together with incremental mode, enables "fuzzy" matching of new documents against existing aggregations)
 
 Bug fixes and improvements: 
 
@@ -11,6 +11,7 @@ Bug fixes and improvements:
 # INF-2710: Added support for SQL server JDBC in DB harvester
 # INF-2709: In offline installer, added support for >1 MongoDB config DB server
 # INF-2680: Modifications to source code to support JDK7
+# INF-2663: Fixed the "widget local" query infrastructure
 # INF-2498: Added graceful degradation for memory-heavy queries (returning lots of large docs)
-
-# INF-XXX: XXX
+# INF-2407: The Community Manager page was not applying community attributes when creating a new community
+# INF-2646, INF-2645: Minor security and testing enhancements to logstash harvester
