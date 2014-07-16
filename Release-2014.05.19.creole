@@ -14,7 +14,7 @@ If upgrading existing nodes and moving to elasticsearch 1.0 (which is recommende
 # [[Upgrade as per usual|https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform#Infinit.e-downloading,installing,andmaintainingtheplatform-Upgradingthesoftware-Internetconnected]] ("yum upgrade infinit.e-config infinit.e-db-instance infinit.e-index-engine infinit.e-processing-engine infinit.e-interface-engine")
 # Install the new "record engine" RPM (yum install infinit.e-record-engine)
 
-** Note 2: The elasticsearch yum repository is not compatible with CentOS/RH5, therefore the following command should be used instead: "curl -O 'https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.0.3.noarch.rpm'; rpm -i elasticsearch-1.0.3.noarch.rpm;"
+** Note 2: The elasticsearch yum repository is not compatible with CentOS/RH5, therefore the following command should be used instead: "curl -O -k 'https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.0.3.noarch.rpm'; rpm -U elasticsearch-1.0.3.noarch.rpm;"
 
 ** Note 3: For Amazon AWS users (with >1 node), it is recommended to update the infinit.e-db-instance RPM to address INF-2601 (see below).
 
