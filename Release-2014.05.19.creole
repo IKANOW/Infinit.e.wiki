@@ -8,13 +8,15 @@ When upgrading existing nodes and remaining at elasticsearch 0.19, the only extr
 
 If upgrading existing nodes and moving to elasticsearch 1.0 (which is recommended), the suggested process is as follows:
 # Stop tomcat6-interface-engine, infinit.e-processing-engine, and infinit.e-index-engine on all API nodes
-# Copy [[this repository|https://bitbucket.org/ikanow/ikanow_infinit.e-preinstall/src/221c40abfda4ed3109c4a36f04e1491656e53c2d/infinit.e-platform.prerequisites/SOURCES/infinit.e-platform.prerequisites/mnt/opt/infinite-install/etc/yum.repos.d/elasticsearch.repo?at=master]] into /etc/yum.repos.d on all API nodes
+# Copy [[this repository|https://bitbucket.org/ikanow/ikanow_infinit.e-preinstall/src/221c40abfda4ed3109c4a36f04e1491656e53c2d/infinit.e-platform.prerequisites/SOURCES/infinit.e-platform.prerequisites/mnt/opt/infinite-install/etc/yum.repos.d/elasticsearch.repo?at=master]] into /etc/yum.repos.d on all API nodes (note - this won't work on CentOS/RH5, see "Note 2" below)
 # Upgrade elasticsearch to 1.0 ("yum upgrade elasticsearch")
 # Upgrade infinit.e-index-engine ("yum upgrade infinit.e-index-engine")
 # [[Upgrade as per usual|https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform#Infinit.e-downloading,installing,andmaintainingtheplatform-Upgradingthesoftware-Internetconnected]] ("yum upgrade infinit.e-config infinit.e-db-instance infinit.e-index-engine infinit.e-processing-engine infinit.e-interface-engine")
 # Install the new "record engine" RPM (yum install infinit.e-record-engine)
 
-** Note 2: For Amazon AWS users (with >1 node), it is recommended to update the infinit.e-db-instance RPM to address INF-2601 (see below).
+** Note 2: The elasticsearch yum repository is not compatible with CentOS/RH5, therefore the following command should be used instead: "curl -O 'https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.0.3.noarch.rpm'; rpm -i elasticsearch-1.0.3.noarch.rpm;"
+
+** Note 3: For Amazon AWS users (with >1 node), it is recommended to update the infinit.e-db-instance RPM to address INF-2601 (see below).
 
 It is possible to upgrade without interrupting any running databases as follows (on each API and DB node):
 ```
@@ -51,4 +53,3 @@ Bug fixes and improvements:
 # INF-2490: In "Follow Web Links" (links) harvest pipeline element, "stop on deduplicate" setting failed if there were more than "max docs" to harvest (didn't go into success_iteration mode)
 # INF-2413: In community manager, add/edit members didn't support multiple pages
 # INF-2269: Tags were being written and queried with case sensitivity, from now on, all tags are converted to lower case (the queries are still case sensitive). Old tags are left case sensitive (unless re-indexed)
-
