@@ -1,0 +1,51 @@
+Release notes for v0.3-1088
+
+New functionality and technology upgrades:
+
+TODO: Kibana/viewing documents
+
+# INF-2802: Kibana can now see a "record-like" view of the documents (requires rebuild of document indexes per community)
+# INF-2799: Kibana can optionally see the results of custom processing
+# INF-2708: Alpha (still undocumented) implementation of Federated Search - allows external sources to be polled for data, transformed into documents, and cached
+# INF-2791: Can now lock time queries to "now" within the GUI
+# INF-2712: Some improvements to AWS install scripts - upgraded offline tomcat version, better support for legacy issues with MongoDB config server order, fixed elasticsearch/logstash versioning issues in CentOS5
+# INF-2685: All the widgets' filter text boxes now support negative selection if prepended with "-"
+# INF-2673: Incorporated support for MongoDB 2.6.x
+# INF-2645: Added the ability to distribute logstash processing across multiple API nodes
+# INF-2663: Added the ability to create user-curated queues and queues filled by queries, with the ability to send alert emails (uses the share interface or enterprise UI)
+# INF-2608: Added a community filter to Kibana to make it easier to find record sets and dashboards
+# INF-2533: Added substitution variables to the source syntax (so secure credentials are less likely to be inadvertently leaked) and for logstash (to help with distribution)
+# INF-2442: Can enter times as well as dates into the UI query builder
+# INF-2118: Enhancements to the security infrastructure, in particular non-admin users can now run Hadoop JARs uploaded by administrators - and the Javascript Engine now implements the Infinit.e sandbox hence is safe for non-admin users to run.
+# INF-XXX: XXXX
+
+Bug fixes and improvements: 
+
+# INF-2803: Rebuilding indexes of child communities will now fail rather than delete the parent index
+# INF-2798: Security improvements to alpha federated query capability (see INF-2708)
+# INF-2794: Deduplication fixes to the harvest "splitter" element
+# INF-2793: Added single share/add call that combines the functionality of share/add, share/add/comm, etc
+# INF-2790: Bug fix for new user/queries queue capability (see XXX)
+# INF-2777: The MongoDB CLI utility "infdb" now supports different AWS regions
+# INF-2776: Map widget: option for not zooming on new query
+# INF-2774: The IKANOW logo in the manager now opens the GUI
+# INF-2770: Better handling for harvest errors caused by documents >16MB (the MongoDB limit)
+# INF-2769: Improved query editor search suggest latency (for higher latency links), plus fixed some escaping bugs that caused errors
+# INF-2768: Fixes to map widget's KML loader
+# INF-2764: Switching user from pending to active in a community doesn't update numbers
+# INF-2763: Fix for custom ingestion harvester (in file harvester) - failed if harvested while job changed
+# INF-2748: Default status for new community members is now "content_publisher" (ie can create sources/custom jobs)
+# INF-2746: Record engine: workaround for logstash tmp cleanup issue (https://logstash.jira.com/browse/LOGSTASH-2273)
+# INF-2740: Harvester did not support websites with self-signed certificates
+# INF-2739: Custom plugins: new incremental changes had broken append/!increment and some !append cases
+# INF-2735: Integrating the Manager webapp with the (currently enterprise and alpha) flow builder UI
+# INF-2731: Removed byte-array backed classloader for custom text/feature extractors - doesn't work at all in practice, many standard classloader activities essentially assume you are using one of the built-in classloaders
+# INF-2760: Fixed multiplicative association bug (failed if geo or time was specified as a factor)
+# INF-2726: "approximate next harvest" being calculated incorrectly in source manager (display issue only)
+# INF-2639: Fixes to the weekly/daily batch aggregation scripts (robustness fixes, now supports elasticsearch-1.0)
+# INF-2554: Tomcat support for virtual hosts
+# INF-2477: Fixed bug in bulk suspend (also ensure working copies of sources are updated with enabled/suspend status)
+# INF-2310: Improved the MongoDB start/start scripts - now much more robust
+# INF-2220: Improvements to the Tika text extractor: can now configured like the File Harvester version
+# INF-1823: MongoDB arbiters now reside on the config servers vs on an arbitrarily chosen node in the replicas
+
