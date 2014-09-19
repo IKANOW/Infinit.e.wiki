@@ -3,7 +3,6 @@ Release notes for v0.3-1088
 New functionality and technology upgrades:
 
 TODO: Kibana/viewing documents
-TODO: preinstall issues
 
 # INF-2802: Kibana can now see a "record-like" view of the documents (requires rebuild of document indexes per community)
 # INF-2799: Kibana can optionally see the results of custom processing
@@ -47,6 +46,7 @@ Bug fixes and improvements:
 # INF-2554: Tomcat support for virtual hosts
 # INF-2477: Fixed bug in bulk suspend (also ensure working copies of sources are updated with enabled/suspend status)
 # INF-2310: Improved the MongoDB start/start scripts - now much more robust
+# INF-2202: Added a logstash installer package for offline installs
 # INF-2220: Improvements to the Tika text extractor: can now configured like the File Harvester version
 # INF-1823: MongoDB arbiters now reside on the config servers vs on an arbitrarily chosen node in the replicas
 
