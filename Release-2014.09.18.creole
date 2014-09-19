@@ -3,6 +3,7 @@ Release notes for v0.3-1088
 New functionality and technology upgrades:
 
 TODO: Kibana/viewing documents
+TODO: preinstall issues
 
 # INF-2802: Kibana can now see a "record-like" view of the documents (requires rebuild of document indexes per community)
 # INF-2799: Kibana can optionally see the results of custom processing
@@ -10,7 +11,7 @@ TODO: Kibana/viewing documents
 # INF-2791: Can now lock time queries to "now" within the GUI
 # INF-2712: Some improvements to AWS install scripts - upgraded offline tomcat version, better support for legacy issues with MongoDB config server order, fixed elasticsearch/logstash versioning issues in CentOS5
 # INF-2685: All the widgets' filter text boxes now support negative selection if prepended with "-"
-# INF-2673: Incorporated support for MongoDB 2.6.x
+# INF-2673: Incorporated support for MongoDB 2.6.x (2.4.10 remains the default)
 # INF-2645: Added the ability to distribute logstash processing across multiple API nodes
 # INF-2663: Added the ability to create user-curated queues and queues filled by queries, with the ability to send alert emails (uses the share interface or enterprise UI)
 # INF-2608: Added a community filter to Kibana to make it easier to find record sets and dashboards
