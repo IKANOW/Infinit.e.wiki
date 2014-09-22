@@ -1,8 +1,12 @@
 Release notes for v0.3-1088
 
-New functionality and technology upgrades:
+**Note that the Kibana document view (INF-2802) will not work on existing communities. In order to make it work on older communities, it is necessary to re-index the community. For a community with id ObjectId("XXX"), the following command (log-in as root) will perform the necessary changes:**
 
-TODO: Kibana/viewing documents
+{{{sh /opt/infinite-home/bin/infinite_indexer.sh --doc --rebuild --query '{ "communityId": { "$oid": "XXX"}}'}}}
+
+//(Note this will delete all documents from elasticsearch and re-create them, resulting in a temporary loss of functionality in the given community)//
+
+New functionality and technology upgrades:
 
 # INF-2802: Kibana can now see a "record-like" view of the documents (requires rebuild of document indexes per community)
 # INF-2799: Kibana can optionally see the results of custom processing
@@ -17,7 +21,6 @@ TODO: Kibana/viewing documents
 # INF-2533: Added substitution variables to the source syntax (so secure credentials are less likely to be inadvertently leaked) and for logstash (to help with distribution)
 # INF-2442: Can enter times as well as dates into the UI query builder
 # INF-2118: Enhancements to the security infrastructure, in particular non-admin users can now run Hadoop JARs uploaded by administrators - and the Javascript Engine now implements the Infinit.e sandbox hence is safe for non-admin users to run.
-# INF-XXX: XXXX
 
 Bug fixes and improvements: 
 
