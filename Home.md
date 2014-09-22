@@ -10,7 +10,7 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all (bi-monthly) releases:
 
-[Release v0.3.1088](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.09.18) - September 2014, highlights: [Support for viewing docs and custom results in Kibana](https://ikanow.jira.com/wiki/display/INFAPI/8.+Visualization+Widgets), [Distributed logstash processing](https://ikanow.jira.com/wiki/display/INFAPI/Logstash+extractor), [Alpha Federated query capability - add results from external APIs to query results](https://ikanow.jira.com/wiki/display/INFAPI/Federated+Query+Source), [Substitution variables for more secure use of access credentials in sources](XXX).
+[Release v0.3.1088](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.09.18) - September 2014, highlights: [Support for viewing docs and custom results in Kibana](https://ikanow.jira.com/wiki/display/INFAPI/8.+Visualization+Widgets), [Distributed logstash processing](https://ikanow.jira.com/wiki/display/INFAPI/Logstash+extractor), [Alpha Federated query capability - add results from external APIs to query results](https://ikanow.jira.com/wiki/display/INFAPI/Federated+Query+Source), [Substitution variables for more secure use of access credentials in sources](https://ikanow.jira.com/wiki/display/INFAPI/Substitution+variables).
 
 [Release v0.3.1014](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.07.03) - July 2014, highlights: [Read/write functionality for shares](https://ikanow.jira.com/wiki/display/INFAPI/Social+-+Share+-+Add+-+Community), [A new "self merge" mode for custom Hadoop plugins](https://ikanow.jira.com/wiki/display/INFOSS/Hadoop+Plugin+Guide#HadoopPluginGuide-Mappingpreviousoutput(selfmerge)-AdvancedTopics)
 
