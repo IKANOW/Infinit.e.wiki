@@ -1,4 +1,6 @@
-Release notes for v0.3-1088
+Release notes for v0.3-1088 
+
+(26 Sep 2014: patch INF-2818)
 
 **Note that the Kibana document view (INF-2802) will not work on existing communities. In order to make it work on older communities, it is necessary to re-index the community. For a community with id ObjectId("XXX"), the following command (log-in as root) will perform the necessary changes:**
 
@@ -24,6 +26,7 @@ New functionality and technology upgrades:
 
 Bug fixes and improvements: 
 
+# INF-2818: Fixed bug with logstash source deletion
 # INF-2803: Rebuilding indexes of child communities will now fail rather than delete the parent index
 # INF-2798: Security improvements to alpha federated query capability (see INF-2708)
 # INF-2794: Deduplication fixes to the harvest "splitter" element
