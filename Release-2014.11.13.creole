@@ -26,6 +26,7 @@ Bug fixes and improvements:
 # INF-2824: Add a substitution variable to workaround the max URL length (move the long strings to the URL params)
 # INF-2818: Fixed a race condition in Logstash integration code
 # INF-2815: Fixed a race condition in custom plugin manager completion checking
+# INF-2811: Improved source deletion API call improvement and robustness (previously deleting many sources at once degraded DB performance due to an open issue with MongoDB)
 # INF-2682: Improve write performance in the database
 # INF-2661: Prevent API or harvest access when the elasticsearch index has red status
 # INF-2244: Allow different documents from the same source to have different tags
