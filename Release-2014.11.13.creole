@@ -1,0 +1,34 @@
+Release notes for v0.4-XXX
+
+** TODO: upgrade instructions for Java, ES-1.0-3, Mdb-2.6, Hadoop-with-ES **
+
+{{code sample}}
+
+New functionality and technology upgrades:
+
+# INF-2840: Technology upgrades: elasticsearch 1.0, MongoDB 2.6, Java JRE 7, decouple Logstash from elasticsearch version
+# INF-2825: TODO enterprise (harvest post processor)
+# INF-2817: Custom Monitor for Hadoop plugins
+# INF-2802: Support visualization of documents from Kibana
+# INF-2406: Support for CORS in the API - including an oauth-like JS library enabling 3rd party logins
+# INF-2533, INF-2816: Custom processing (Hadoop) can now read records as well as documents (and other custom jobs)
+# INF-2799: Option to index custom (Hadoop) results (enabling them to be visualized on the Kibana dashboard)
+
+Bug fixes and improvements: 
+
+# INF-2854: Moved to daily incremental backup
+# INF-2844: Remove confusing "average freq" statistic from entity significance widget, improved freq scaling
+# INF-2837: Support hostnames in non-AWS DB configuraiton
+# INF-2838, INF-2836: Fix to map widget KML uploader
+# INF-2833: Workaround for new browser security rules that broke PDF export
+# INF-2830: Allow hiding of Manager logo
+# INF-2829: UX improvements for source editor - templates section
+# INF-2824: Add a substitution variable to workaround the max URL length (move the long strings to the URL params)
+# INF-2818: Fixed a race condition in Logstash integration code
+# INF-2815: Fixed a race condition in custom plugin manager completion checking
+# INF-2682: Improve write performance in the database
+# INF-2661: Prevent API or harvest access when the elasticsearch index has red status
+# INF-2244: Allow different documents from the same source to have different tags
+# INF-1406: Minimized sync lock around SMB fileshare library to improve harvest performance
+
+# INF-XXX: YYY
