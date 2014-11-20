@@ -1,8 +1,14 @@
-Release notes for v0.4-XXX
+Release notes for v0.4
 
-** TODO: upgrade instructions for Java, ES-1.0-3, Mdb-2.6, Hadoop-with-ES **
+**Release Notes:**
 
-{{code sample}}
+The following technologies are now the default:
+# MongoDB 2.6.5 (TODO upgrade instructions)
+# Elasticsearch 1.0-3 (TODO upgrade instructions)
+# Java 7 (TODO upgrade instructions)
+It is recommended to upgrade all existing clusters to the new technologies, using the above links. Note that support for Elasticsearch v0.19 will be removed in the next release (Jan 2015). 
+
+In addition, the new Hadoop-Elasticsearch integration requires that a new RPM (available in the usual yum repo), infinit.e-index-interface be installed on standalone DB nodes. Installation instructions for this RPM is here. TODO
 
 New functionality and technology upgrades:
 
