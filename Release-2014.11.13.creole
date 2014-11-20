@@ -10,7 +10,7 @@ It is recommended to upgrade all existing clusters to the new technologies, usin
 
 In addition, the new Hadoop-Elasticsearch integration requires that a new RPM (available in the usual yum repo), infinit.e-index-interface be installed on standalone DB nodes. Installation instructions for this RPM is [here](TODO).
 
-New functionality and technology upgrades:
+**New functionality and technology upgrades:**
 
 # INF-2840: Technology upgrades: elasticsearch 1.0, MongoDB 2.6, Java JRE 7, decouple Logstash from elasticsearch version
 # INF-2825: TODO enterprise (harvest post processor)
@@ -20,7 +20,7 @@ New functionality and technology upgrades:
 # INF-2533, INF-2816: Custom processing (Hadoop) can now read records as well as documents (and other custom jobs)
 # INF-2799: Option to index custom (Hadoop) results (enabling them to be visualized on the Kibana dashboard)
 
-Bug fixes and improvements: 
+**Bug fixes and improvements:**
 
 # INF-2854: Moved to daily incremental backup
 # INF-2844: Remove confusing "average freq" statistic from entity significance widget, improved freq scaling
