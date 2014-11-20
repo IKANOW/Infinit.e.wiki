@@ -1,14 +1,14 @@
-Release notes for v0.4
+Release notes for v0.4:
 
 **Release Notes:**
 
 The following technologies are now the default:
-# MongoDB 2.6.5 (TODO upgrade instructions)
-# Elasticsearch 1.0-3 (TODO upgrade instructions)
+# MongoDB 2.6.5 ([upgrade instructions here](https://ikanow.jira.com/wiki/display/INFOSS/MongoDB+upgrade+notes))
+# Elasticsearch 1.0-3 ([upgrade instructions](https://ikanow.jira.com/wiki/display/INFOSS/Elasticsearch+upgrade+notes))
 # Java 7 (TODO upgrade instructions)
 It is recommended to upgrade all existing clusters to the new technologies, using the above links. Note that support for Elasticsearch v0.19 will be removed in the next release (Jan 2015). 
 
-In addition, the new Hadoop-Elasticsearch integration requires that a new RPM (available in the usual yum repo), infinit.e-index-interface be installed on standalone DB nodes. Installation instructions for this RPM is here. TODO
+In addition, the new Hadoop-Elasticsearch integration requires that a new RPM (available in the usual yum repo), infinit.e-index-interface be installed on standalone DB nodes. Installation instructions for this RPM is [here](TODO).
 
 New functionality and technology upgrades:
 
@@ -37,5 +37,3 @@ Bug fixes and improvements:
 # INF-2661: Prevent API or harvest access when the elasticsearch index has red status
 # INF-2244: Allow different documents from the same source to have different tags
 # INF-1406: Minimized sync lock around SMB fileshare library to improve harvest performance
-
-# INF-XXX: YYY
