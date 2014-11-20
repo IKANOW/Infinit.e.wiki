@@ -3,7 +3,7 @@ Release notes for v0.4:
 **Release Notes:**
 
 The following technologies are now the default:
-# MongoDB 2.6.5 ([[https://ikanow.jira.com/wiki/display/INFOSS/MongoDB+upgrade+notes|upgrade instructions here]])
+# MongoDB 2.6.5 ([[upgrade instructions here|https://ikanow.jira.com/wiki/display/INFOSS/MongoDB+upgrade+notes]])
 # Elasticsearch 1.0-3 ([upgrade instructions](https://ikanow.jira.com/wiki/display/INFOSS/Elasticsearch+upgrade+notes))
 # Java 7 (TODO upgrade instructions)
 It is recommended to upgrade all existing clusters to the new technologies, using the above links. Note that support for Elasticsearch v0.19 will be removed in the next release (Jan 2015). 
