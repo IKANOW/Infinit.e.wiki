@@ -5,7 +5,7 @@ Release notes for v0.4:
 The following technologies are now the default:
 # MongoDB 2.6.5 ([[upgrade instructions|https://ikanow.jira.com/wiki/display/INFOSS/MongoDB+upgrade+notes]])
 # Elasticsearch 1.0-3 ([[upgrade instructions|https://ikanow.jira.com/wiki/display/INFOSS/Elasticsearch+upgrade+notes]])
-# Java 7 (TODO upgrade instructions)
+# Java 7 (Simply download the latest JDK7 RPM from the Oracle website, install on all nodes (check that "/usr/java/latest" and "/usr/java/default" now point to the right directory, and restart "infinit.e-index-engine" and "tomcat6-interface-engine" services).
 It is recommended to upgrade all existing clusters to the new technologies, using the above links. Note that support for Elasticsearch v0.19 will be removed in the next release (Jan 2015). 
 
 In addition, the new Hadoop-Elasticsearch integration requires that a new RPM (available in the usual yum repo), infinit.e-index-interface be installed on standalone DB nodes. Installation instructions for this RPM is [here](TODO).
