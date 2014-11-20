@@ -13,7 +13,6 @@ In addition, the new Hadoop-Elasticsearch integration requires that a new RPM (a
 **New functionality and technology upgrades:**
 
 # INF-2840: Technology upgrades: elasticsearch 1.0, MongoDB 2.6, Java JRE 7, decouple Logstash from elasticsearch version
-# INF-2825: TODO enterprise (harvest post processor)
 # INF-2817: Custom Monitor for Hadoop plugins
 # INF-2802: Support visualization of documents from Kibana
 # INF-2406: Support for CORS in the API - including an oauth-like JS library enabling 3rd party logins
