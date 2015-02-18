@@ -1,0 +1,27 @@
+Release notes for v0.4-1207.107
+
+**New functionality and technology upgrades:**
+
+# CYB-32: Improved Kibana widget integration with UI framework (drag/drop)
+# INF-2828, INF-2839, CYB-25: New templated source widget
+# INF-2874, INF-2877: Support for saved queries and pivots in the existing UI
+# INF-2866: Beta split of communities into data groups and user groups
+# INF-2865: Merging custom capability into the source editor
+# INF-2840, INF-2858: Added elasticsearch 1.3 and 1.4 support
+# INF-2856: Support authentication pre-processing for link following using text engine interface
+# INF-2533: Support for reading/writing records using Hadoop
+# CYB-29, INF-2708: Support for command-line scripting in Federated Queries and Feature Engines
+
+**Bug fixes and improvements:**
+
+# INF-2880: Simple bulk interface for community joining/leaving
+# INF-2870: Fixes to Hadoop engine with source editor
+# INF-2854: Made DB backup incremental to support larger sizes
+# INF-2844: Fixed bugs in entity significance
+# INF-2811: Workaround map/reduce bug in MongoDB
+# INF-2869: Partial fix for XML field prefixes
+# INF-2857: Update to latest to Salience (fixes crash on docs that are long lists)
+# INF-2688: Added read/write support for shares
+# INF-2686: Fixed security hole with sharing artefacts with custom jobs
+# INF-2668: Improve real-time index performance using elasticsearch 1.0+ improvements
+# INF-2222: Fix refresh bug on Query Metrics widget
