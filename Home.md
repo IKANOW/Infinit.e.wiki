@@ -10,6 +10,8 @@ The web site describing the Infinit.e REST and Widget APIs is [here](https://ika
 
 This page will contain details of all (bi-monthly) releases:
 
+[Release v0.4.1207](https://github.com/IKANOW/Infinit.e/wiki/Release-2015.01.28) - Jan 2015, highlights: Technology updates to elasticsearch 1.4, Further custom/source editing integration, Templated source widget, support for command-line scripting, Shareable saved queries and pivots (=query settings/sources)
+
 [Release v0.4.1154](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.11.13) - November 2014, highlights: Technology upgrades to elasticsearch 1.0 (1.3 supported), MongoDB 2.6, Java 7; [Ability to run custom jobs over records](https://ikanow.jira.com/wiki/display/INFAPI/GUI+Utilities+-+Plugin+Manager); A monitoring UI for custom jobs; [Support for CORS-compliant access](https://ikanow.jira.com/wiki/display/INFAPI/3rd+Party+App+Integration+-+Example); [Documents and the results of Hadoop jobs can now be viewed from the Kibana-based Record Analyzer](https://ikanow.jira.com/wiki/display/INFAPI/Record+Analyzer).
 
 [Release v0.3.1088](https://github.com/IKANOW/Infinit.e/wiki/Release-2014.09.18) - September 2014, highlights: [Support for viewing docs and custom results in Kibana](https://ikanow.jira.com/wiki/display/INFAPI/8.+Visualization+Widgets), [Distributed logstash processing](https://ikanow.jira.com/wiki/display/INFAPI/Logstash+extractor), [Alpha Federated query capability - add results from external APIs to query results](https://ikanow.jira.com/wiki/display/INFAPI/Federated+Query+Source), [Substitution variables for more secure use of access credentials in sources](https://ikanow.jira.com/wiki/display/INFAPI/Substitution+variables).
