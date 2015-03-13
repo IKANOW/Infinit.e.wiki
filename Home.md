@@ -1,6 +1,6 @@
 Welcome to the Infinit.e github wiki!
 
-The web site describing the open source Infinit.e platform is [here](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview). We're currently "in between" developer forums, we can be contacted via the [github issues page](https://github.com/IKANOW/Infinit.e/issues) or at support@ikanow.com.
+The web site describing the IKANOW community platform platform is [here](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview). We're currently "in between" developer forums, we can be contacted via the [github issues page](https://github.com/IKANOW/Infinit.e/issues) or at support@ikanow.com.
 
 This includes instructions for using yum to download the binaries generated from the sources maintained here: [yum install details](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+-+downloading%2C+installing%2C+and+maintaining+the+platform). **Note the recommended URLs for the yum repositories have changed as of Jan 2014, use "yum.ikanow.com" in the URLs in repo files.**
 
@@ -9,6 +9,8 @@ The latest binaries are hosted [here](http://www.ikanow.com/?page_id=9787). An a
 The web site describing the Infinit.e REST and Widget APIs is [here](https://ikanow.jira.com/wiki/display/INFAPI/Home).
 
 This page will contain details of all (bi-monthly) releases:
+
+March 2015 - this release is being delayed due to the large number of forthcoming non-backwards-compatible technology upgrades (Java/Elasticsearch/Cloudera).
 
 [Release v0.4.1207](https://github.com/IKANOW/Infinit.e/wiki/Release-2015.01.28) - Jan 2015, highlights: Technology updates to elasticsearch 1.4, Further custom/source editing integration, Templated source widget, support for command-line scripting, Shareable saved queries and pivots (=query settings/sources)
 
