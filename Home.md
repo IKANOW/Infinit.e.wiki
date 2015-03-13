@@ -1,4 +1,4 @@
-Welcome to the Infinit.e github wiki!
+Welcome to the IKANOW community edition (Infinit.e) github wiki!
 
 The web site describing the IKANOW community platform platform is [here](https://ikanow.jira.com/wiki/display/INFOSS/Infinit.e+Overview). We're currently "in between" developer forums, we can be contacted via the [github issues page](https://github.com/IKANOW/Infinit.e/issues) or at support@ikanow.com.
 
