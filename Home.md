@@ -13,7 +13,7 @@ This page will contain details of all (bi-monthly) releases:
 **Important News, May 2015**: Infinit.e is moving into a maintenance cycle as we focus new development efforts on Infinit.e's successor, [Aleph2](https://github.com/IKANOW/Aleph2/wiki/Aleph2-basic-concepts), which will be available in beta ~Q3 2015.
 
 Here is the plan with regard to Infinit.e:
-* We recommend existing users do not upgrade beyond the latest v0.4 release (Jan 2015). To simplify this, we are leaving the existing YUM repo (yum.ikanow.com/infinit.e-install-repo and /infinit.e-preinstall-repo) pointed at that version. We will be rolling out bug fixes to this release.
+* We recommend existing community users do not upgrade beyond the latest v0.4 release (Jan 2015). To simplify this, we are leaving the existing YUM repo (yum.ikanow.com/infinit.e-install-repo and /infinit.e-preinstall-repo) pointed at that version. We will be rolling out bug fixes to this release.
 * We will continue to build limited new functionality (and bug fixes) to v0.5 and beyond (an increment in minor version number indicates a non-backwards compatible change) - these will be released as open source and can be obtained via different repos (yum.ikanow.com/newest/infinit.e-install-repo and /newest/infinit.e-preinstall-repo)
 
 [Release v0.5.1207.108](https://github.com/IKANOW/Infinit.e/wiki/Release-2015.04.09) - March 2015. v0.5 upgrades a number of core technologies (Elasticsearch, Java, MonogDB, Hadoop). As noted above, v0.5+ lives in a different repository and it is recommended that v0.4- users remain at v0.4 (which will get the same bug fixes as v0.5+)
