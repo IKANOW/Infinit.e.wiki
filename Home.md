@@ -13,7 +13,7 @@ This page will contain details of all (bi-monthly) releases:
 **Important News, May 2015**: Infinit.e is moving into a maintenance cycle as we focus new development efforts on Infinit.e's successor, [Aleph2](https://github.com/IKANOW/Aleph2/wiki/Aleph2-basic-concepts), which will be available in beta ~Q3 2015.
 
 Here is the plan with regard to Infinit.e:
-* We recommend existing community users do not upgrade beyond the latest v0.4 release (Jan 2015). To simplify this, we are leaving the existing YUM repo (yum.ikanow.com/infinit.e-install-repo and /infinit.e-preinstall-repo) pointed at that version. We will be rolling out bug fixes to this release.
+* We recommend existing "v0" community users do not upgrade beyond the latest v0.4 release (Jan 2015). To simplify this, we are leaving the existing YUM repo (yum.ikanow.com/infinit.e-install-repo and /infinit.e-preinstall-repo) pointed at that version. We will be rolling out bug fixes to this release.
 * We will continue to build limited new functionality (and bug fixes) to v1.0 and beyond (an increment in minor version number indicates a non-backwards compatible change) - these will be released as open source and can be obtained via different repos (yum.ikanow.com/newest/infinit.e-install-repo and /newest/infinit.e-preinstall-repo). (All our enterprise customers are already at v0.5+, moving shortly to v1.0+)
 * For V1 users (v1.0+) requiring/desiring the new functionality provided by Aleph2, it will be possible to use "V2" plugins within V1. These will be documented on the Aleph2 github site as they become available. 
 
