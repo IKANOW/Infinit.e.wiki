@@ -1,6 +1,6 @@
 March 2015 version 0.5-1207.108
 
-TODO as TODO noted here, it is recommended that v0.4 and earlier users remain on v0.4 (Jan 2015), which will continue to be maintained. 
+As noted on the main page, it is recommended that v0.4 and earlier users remain on v0.4 (Jan 2015), which will continue to be maintained. 
 
 Major changes:
 * Compiled against JDK8 - meanining JDK8 must be installed in `/usr/java` as `/usr/java/latest` and `/usr/java/default` - upgrade instructions are here: TODO
