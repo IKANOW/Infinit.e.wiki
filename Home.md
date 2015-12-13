@@ -17,7 +17,9 @@ Here is the plan with regard to Infinit.e:
 * We will continue to build limited new functionality (and bug fixes) to v1.0 and beyond (an increment in minor version number indicates a non-backwards compatible change) - these will be released as open source and can be obtained via different repos (yum.ikanow.com/newest/infinit.e-install-repo and /newest/infinit.e-preinstall-repo). (All our enterprise customers are already at v0.5+, moving shortly to v1.0+)
 * For V1 users (v1.0+) requiring/desiring the new functionality provided by Aleph2, it will be possible to use "V2" plugins within V1. These will be documented on the Aleph2 github site as they become available. 
 
-**Release v1.4.1289.0 - October 2015**. v1.4 - added support for CDH2.3.
+**Release v1.5.1293.0 - November/December 2015**. v1.5 - misc aleph2/next gen UI integration fixes/improvements.
+
+**Release v1.4.1289.0 - October 2015**. v1.4 - added support for HDP2.3.
 
 **Release v1.4.1286.0 - September 2015**. v1.3 - added support for v2 purge and test harvest functions. 
 
